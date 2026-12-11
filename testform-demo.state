@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "serial": 97,
+  "serial": 98,
   "lineage": "fd274d7c-ad14-4294-bc84-ca527701346d",
-  "lastSync": "2026-12-11T06:17:47.550Z",
+  "lastSync": "2026-12-11T06:18:41.203Z",
   "provider": "github",
   "resources": [
     {
@@ -1958,6 +1958,926 @@
         }
       },
       "lastApplied": "2026-12-11T06:09:01.082Z"
+    },
+    {
+      "type": "testrun",
+      "address": "Magento-20260611_155546_5f736a.run.feature.@tr-1",
+      "path": "testruns/Magento-20260611_155546_5f736a.run.feature",
+      "tag": "@tr-1",
+      "attributes": {
+        "localHash": "ec7361cbe03d33f8e715d1c707042bfaa8ab8e49998a964f64875d03edc1ecc7",
+        "remoteId": "testform-demo:1335",
+        "issueNumber": 1335,
+        "createdAt": "2026-12-11T06:17:51Z",
+        "updatedAt": "2026-12-11T06:17:51Z",
+        "title": "Magento-20260611_155546_5f736a",
+        "body": "### 🟡 **SKIPPED** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **8** | **0** | **0** | **0** | **0** | **0** | **8** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| 🟢 Passed | `@tc-01` | #1270 Validar error al agregar al carrito sin seleccionar atributos | `cart.case.feature` |\n| 🟢 Passed | `@tc-01` | #1272 Filtrar productos por atributos (Tamaño y Color) | `catalog.case.feature` |\n| 🟢 Passed | `@tc-01` | #1274 Completar el paso de Envío (Shipping Step) | `checkout.case.feature` |\n| 🟢 Passed | `@tc-01` | #1276 Crear una nueva cuenta de cliente exitosamente | `customer.case.feature` |\n| 🟢 Passed | `@tc-02` | #1271 Agregar un producto configurable exitosamente al carrito | `cart.case.feature` |\n| 🟢 Passed | `@tc-02` | #1273 Búsqueda de productos desde la barra de búsqueda general | `catalog.case.feature` |\n| 🟢 Passed | `@tc-02` | #1275 Validar el resumen y realizar el pago (Payment Step) | `checkout.case.feature` |\n| 🟢 Passed | `@tc-02` | #1277 Iniciar sesión con una cuenta existente | `customer.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "component": "microservicio-1",
+          "startDate": "2026-06-11",
+          "endDate": "2026-06-11",
+          "Status": "skipped",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "skipped",
+        "testcases": {
+          "Magento/cart.case.feature.@tc-01": "passed",
+          "Magento/cart.case.feature.@tc-02": "passed",
+          "Magento/catalog.case.feature.@tc-01": "passed",
+          "Magento/catalog.case.feature.@tc-02": "passed",
+          "Magento/checkout.case.feature.@tc-01": "passed",
+          "Magento/checkout.case.feature.@tc-02": "passed",
+          "Magento/customer.case.feature.@tc-01": "passed",
+          "Magento/customer.case.feature.@tc-02": "passed"
+        }
+      },
+      "lastApplied": "2026-12-11T06:17:53.743Z"
+    },
+    {
+      "type": "testrun",
+      "address": "Magento-20260612_120000_6be4l9.run.feature.@tr-6",
+      "path": "testruns/Magento-20260612_120000_6be4l9.run.feature",
+      "tag": "@tr-6",
+      "attributes": {
+        "localHash": "aba563af9d2a2d8f41ef7028cc356e8f301934abedc439ac9cc61d048f2b936a",
+        "remoteId": "testform-demo:1336",
+        "issueNumber": 1336,
+        "createdAt": "2026-12-11T06:17:54Z",
+        "updatedAt": "2026-12-11T06:17:54Z",
+        "title": "Magento-20260612_120000_6be4l9",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **7** | **7** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1274 Completar el paso de Envío (Shipping Step) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1270 Validar error al agregar al carrito sin seleccionar atributos | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1276 Crear una nueva cuenta de cliente exitosamente | `customer.case.feature` |\n| ⏳ Pending | `@tc-02` | #1273 Búsqueda de productos desde la barra de búsqueda general | `catalog.case.feature` |\n| ⏳ Pending | `@tc-02` | #1275 Validar el resumen y realizar el pago (Payment Step) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1271 Agregar un producto configurable exitosamente al carrito | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1277 Iniciar sesión con una cuenta existente | `customer.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "component": "microservicio-1",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "Magento/catalog.case.feature.@tc-02": "pending",
+          "Magento/checkout.case.feature.@tc-01": "pending",
+          "Magento/checkout.case.feature.@tc-02": "pending",
+          "Magento/cart.case.feature.@tc-01": "pending",
+          "Magento/cart.case.feature.@tc-02": "pending",
+          "Magento/customer.case.feature.@tc-01": "pending",
+          "Magento/customer.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:17:56.477Z"
+    },
+    {
+      "type": "testrun",
+      "address": "Magento-20260612_120001_hq71js.run.feature.@tr-7",
+      "path": "testruns/Magento-20260612_120001_hq71js.run.feature",
+      "tag": "@tr-7",
+      "attributes": {
+        "localHash": "74133f5aab5e7d434ac48e2e55bfca9f9b951aa6b83f8f16b53ede5ba2b505ee",
+        "remoteId": "testform-demo:1337",
+        "issueNumber": 1337,
+        "createdAt": "2026-12-11T06:17:56Z",
+        "updatedAt": "2026-12-11T06:17:56Z",
+        "title": "Magento-20260612_120001_hq71js",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **1** | **0** | **0** | **0** | **0** | **3** | **4** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| 🟢 Passed | `@tc-01` | #1272 Filtrar productos por atributos (Tamaño y Color) | `catalog.case.feature` |\n| ⏳ Pending | `@tc-01` | #1274 Completar el paso de Envío (Shipping Step) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1270 Validar error al agregar al carrito sin seleccionar atributos | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1276 Crear una nueva cuenta de cliente exitosamente | `customer.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "component": "microservicio-1",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "Magento/catalog.case.feature.@tc-01": "passed",
+          "Magento/checkout.case.feature.@tc-01": "pending",
+          "Magento/cart.case.feature.@tc-01": "pending",
+          "Magento/customer.case.feature.@tc-01": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:17:58.908Z"
+    },
+    {
+      "type": "testrun",
+      "address": "Magento-20260612_120002_9ca62m.run.feature.@tr-8",
+      "path": "testruns/Magento-20260612_120002_9ca62m.run.feature",
+      "tag": "@tr-8",
+      "attributes": {
+        "localHash": "f00c6ecafd731a213de00ca192c48d2b5496b4be55399df62813fa06bb2ab8b3",
+        "remoteId": "testform-demo:1338",
+        "issueNumber": 1338,
+        "createdAt": "2026-12-11T06:17:59Z",
+        "updatedAt": "2026-12-11T06:17:59Z",
+        "title": "Magento-20260612_120002_9ca62m",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **8** | **8** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1272 Filtrar productos por atributos (Tamaño y Color) | `catalog.case.feature` |\n| ⏳ Pending | `@tc-01` | #1274 Completar el paso de Envío (Shipping Step) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1270 Validar error al agregar al carrito sin seleccionar atributos | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1276 Crear una nueva cuenta de cliente exitosamente | `customer.case.feature` |\n| ⏳ Pending | `@tc-02` | #1273 Búsqueda de productos desde la barra de búsqueda general | `catalog.case.feature` |\n| ⏳ Pending | `@tc-02` | #1275 Validar el resumen y realizar el pago (Payment Step) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1271 Agregar un producto configurable exitosamente al carrito | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1277 Iniciar sesión con una cuenta existente | `customer.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "component": "microservicio-1",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "Magento/catalog.case.feature.@tc-01": "pending",
+          "Magento/catalog.case.feature.@tc-02": "pending",
+          "Magento/checkout.case.feature.@tc-01": "pending",
+          "Magento/checkout.case.feature.@tc-02": "pending",
+          "Magento/cart.case.feature.@tc-01": "pending",
+          "Magento/cart.case.feature.@tc-02": "pending",
+          "Magento/customer.case.feature.@tc-01": "pending",
+          "Magento/customer.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:01.581Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OpenCart-20260611_155551_34d41d.run.feature.@tr-2",
+      "path": "testruns/OpenCart-20260611_155551_34d41d.run.feature",
+      "tag": "@tr-2",
+      "attributes": {
+        "localHash": "92392eba3dad0883a7f73fe1319211087e8cca8e5887622ea36331d8304109a8",
+        "remoteId": "testform-demo:1339",
+        "issueNumber": 1339,
+        "createdAt": "2026-12-11T06:18:01Z",
+        "updatedAt": "2026-12-11T06:18:01Z",
+        "title": "OpenCart-20260611_155551_34d41d",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **9** | **9** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1278 Iniciar sesión exitosamente | `account.case.feature` |\n| ⏳ Pending | `@tc-01` | #1281 Agregar producto al carrito desde la vista de resultados | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1283 Completar la compra como invitado (Guest Checkout) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1285 Buscar un producto específico | `shopping.case.feature` |\n| ⏳ Pending | `@tc-02` | #1279 Error de inicio de sesión por credenciales incorrectas | `account.case.feature` |\n| ⏳ Pending | `@tc-02` | #1282 Visualizar y actualizar contenido del carrito de compras | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1284 Error al procesar el pago por no aceptar los términos | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1286 Navegar por categorías del menú | `shopping.case.feature` |\n| ⏳ Pending | `@tc-03` | #1280 Registrar una nueva cuenta | `account.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "component": "microservicio-3",
+          "startDate": "2026-06-10",
+          "endDate": "2026-06-18",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OpenCart/account.case.feature.@tc-01": "pending",
+          "OpenCart/account.case.feature.@tc-02": "pending",
+          "OpenCart/account.case.feature.@tc-03": "pending",
+          "OpenCart/cart.case.feature.@tc-01": "pending",
+          "OpenCart/cart.case.feature.@tc-02": "pending",
+          "OpenCart/checkout.case.feature.@tc-01": "pending",
+          "OpenCart/checkout.case.feature.@tc-02": "pending",
+          "OpenCart/shopping.case.feature.@tc-01": "pending",
+          "OpenCart/shopping.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:04.134Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OpenCart-20260612_120000_zkzodt.run.feature.@tr-9",
+      "path": "testruns/OpenCart-20260612_120000_zkzodt.run.feature",
+      "tag": "@tr-9",
+      "attributes": {
+        "localHash": "ed9443f491b84c43b9e958ecbffa5cd94295a4f32c65367771c0c57d25937f66",
+        "remoteId": "testform-demo:1340",
+        "issueNumber": 1340,
+        "createdAt": "2026-12-11T06:18:04Z",
+        "updatedAt": "2026-12-11T06:18:04Z",
+        "title": "OpenCart-20260612_120000_zkzodt",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **9** | **9** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1278 Iniciar sesión exitosamente | `account.case.feature` |\n| ⏳ Pending | `@tc-01` | #1283 Completar la compra como invitado (Guest Checkout) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1285 Buscar un producto específico | `shopping.case.feature` |\n| ⏳ Pending | `@tc-01` | #1281 Agregar producto al carrito desde la vista de resultados | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1279 Error de inicio de sesión por credenciales incorrectas | `account.case.feature` |\n| ⏳ Pending | `@tc-02` | #1284 Error al procesar el pago por no aceptar los términos | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1286 Navegar por categorías del menú | `shopping.case.feature` |\n| ⏳ Pending | `@tc-02` | #1282 Visualizar y actualizar contenido del carrito de compras | `cart.case.feature` |\n| ⏳ Pending | `@tc-03` | #1280 Registrar una nueva cuenta | `account.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "component": "microservicio-3",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OpenCart/account.case.feature.@tc-01": "pending",
+          "OpenCart/account.case.feature.@tc-02": "pending",
+          "OpenCart/account.case.feature.@tc-03": "pending",
+          "OpenCart/checkout.case.feature.@tc-01": "pending",
+          "OpenCart/checkout.case.feature.@tc-02": "pending",
+          "OpenCart/shopping.case.feature.@tc-01": "pending",
+          "OpenCart/shopping.case.feature.@tc-02": "pending",
+          "OpenCart/cart.case.feature.@tc-01": "pending",
+          "OpenCart/cart.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:06.639Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OpenCart-20260612_120001_lcte3d.run.feature.@tr-10",
+      "path": "testruns/OpenCart-20260612_120001_lcte3d.run.feature",
+      "tag": "@tr-10",
+      "attributes": {
+        "localHash": "0bda52f8608a1a1d86b89c6f9e4d65905be554a00a3c50e4741ad22121ed972f",
+        "remoteId": "testform-demo:1341",
+        "issueNumber": 1341,
+        "createdAt": "2026-12-11T06:18:06Z",
+        "updatedAt": "2026-12-11T06:18:06Z",
+        "title": "OpenCart-20260612_120001_lcte3d",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **4** | **4** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1278 Iniciar sesión exitosamente | `account.case.feature` |\n| ⏳ Pending | `@tc-01` | #1283 Completar la compra como invitado (Guest Checkout) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1285 Buscar un producto específico | `shopping.case.feature` |\n| ⏳ Pending | `@tc-01` | #1281 Agregar producto al carrito desde la vista de resultados | `cart.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "component": "microservicio-3",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OpenCart/account.case.feature.@tc-01": "pending",
+          "OpenCart/checkout.case.feature.@tc-01": "pending",
+          "OpenCart/shopping.case.feature.@tc-01": "pending",
+          "OpenCart/cart.case.feature.@tc-01": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:08.802Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OpenCart-20260612_120002_88b60u.run.feature.@tr-11",
+      "path": "testruns/OpenCart-20260612_120002_88b60u.run.feature",
+      "tag": "@tr-11",
+      "attributes": {
+        "localHash": "19c74271241b7cbb666fdb117ee3e5e8420bd5355a06287ade1adc70d9801031",
+        "remoteId": "testform-demo:1342",
+        "issueNumber": 1342,
+        "createdAt": "2026-12-11T06:18:09Z",
+        "updatedAt": "2026-12-11T06:18:09Z",
+        "title": "OpenCart-20260612_120002_88b60u",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **9** | **9** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1278 Iniciar sesión exitosamente | `account.case.feature` |\n| ⏳ Pending | `@tc-01` | #1283 Completar la compra como invitado (Guest Checkout) | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1285 Buscar un producto específico | `shopping.case.feature` |\n| ⏳ Pending | `@tc-01` | #1281 Agregar producto al carrito desde la vista de resultados | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1279 Error de inicio de sesión por credenciales incorrectas | `account.case.feature` |\n| ⏳ Pending | `@tc-02` | #1284 Error al procesar el pago por no aceptar los términos | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1286 Navegar por categorías del menú | `shopping.case.feature` |\n| ⏳ Pending | `@tc-02` | #1282 Visualizar y actualizar contenido del carrito de compras | `cart.case.feature` |\n| ⏳ Pending | `@tc-03` | #1280 Registrar una nueva cuenta | `account.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "component": "microservicio-3",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OpenCart/account.case.feature.@tc-01": "pending",
+          "OpenCart/account.case.feature.@tc-02": "pending",
+          "OpenCart/account.case.feature.@tc-03": "pending",
+          "OpenCart/checkout.case.feature.@tc-01": "pending",
+          "OpenCart/checkout.case.feature.@tc-02": "pending",
+          "OpenCart/shopping.case.feature.@tc-01": "pending",
+          "OpenCart/shopping.case.feature.@tc-02": "pending",
+          "OpenCart/cart.case.feature.@tc-01": "pending",
+          "OpenCart/cart.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:11.003Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OrangeHRM-20260611_155558_06a56c.run.feature.@tr-3",
+      "path": "testruns/OrangeHRM-20260611_155558_06a56c.run.feature",
+      "tag": "@tr-3",
+      "attributes": {
+        "localHash": "9077b8864b0e038b0d3cfeb2b6443741a6423bbe27f4aba3a34c68cb1c2a136b",
+        "remoteId": "testform-demo:1343",
+        "issueNumber": 1343,
+        "createdAt": "2026-12-11T06:18:11Z",
+        "updatedAt": "2026-12-11T06:18:11Z",
+        "title": "OrangeHRM-20260611_155558_06a56c",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **27** | **27** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1287 Buscar un usuario existente por nombre de usuario | `admin.case.feature` |\n| ⏳ Pending | `@tc-01` | #1291 Publicar un estado en el muro | `buzz.case.feature` |\n| ⏳ Pending | `@tc-01` | #1293 Verificar la visibilidad de todos los widgets principales | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-01` | #1295 Búsqueda exitosa de un empleado | `directory.case.feature` |\n| ⏳ Pending | `@tc-01` | #1297 Solicitar un permiso con días disponibles | `leave.case.feature` |\n| ⏳ Pending | `@tc-01` | #1300 Inicio de sesión exitoso con credenciales válidas | `login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1305 Actualizar información de contacto | `my_info.case.feature` |\n| ⏳ Pending | `@tc-01` | #1307 Agregar un nuevo empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-01` | #1310 Crear una nueva vacante | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-01` | #1312 Realizar \"Punch In\" (Registro de entrada) | `time.case.feature` |\n| ⏳ Pending | `@tc-02` | #1288 Buscar y filtrar usuarios por Rol y Estado | `admin.case.feature` |\n| ⏳ Pending | `@tc-02` | #1292 Dar 'Me gusta' a una publicación | `buzz.case.feature` |\n| ⏳ Pending | `@tc-02` | #1294 Acceso rápido mediante los iconos de Quick Launch | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-02` | #1296 Filtrar por puesto de trabajo (Job Title) | `directory.case.feature` |\n| ⏳ Pending | `@tc-02` | #1298 Asignar permisos desde el rol de administrador | `leave.case.feature` |\n| ⏳ Pending | `@tc-02` | #1301 Inicio de sesión fallido por credenciales incorrectas | `login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1306 Agregar contacto de emergencia | `my_info.case.feature` |\n| ⏳ Pending | `@tc-02` | #1308 Buscar un empleado por nombre | `pim.case.feature` |\n| ⏳ Pending | `@tc-02` | #1311 Agregar un candidato nuevo | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-02` | #1313 Crear y enviar una hoja de tiempo (Timesheet) | `time.case.feature` |\n| ⏳ Pending | `@tc-03` | #1289 Limpiar filtros de búsqueda | `admin.case.feature` |\n| ⏳ Pending | `@tc-03` | #1299 Aprobar una solicitud de permiso pendiente | `leave.case.feature` |\n| ⏳ Pending | `@tc-03` | #1302 Intento de inicio de sesión con campos requeridos vacíos | `login.case.feature` |\n| ⏳ Pending | `@tc-03` | #1309 Eliminar un registro de empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-04` | #1290 Agregar un nuevo usuario del sistema | `admin.case.feature` |\n| ⏳ Pending | `@tc-04` | #1303 Redirección para recuperar contraseña | `login.case.feature` |\n| ⏳ Pending | `@tc-05` | #1304 Redirección al sitio oficial de OrangeHRM | `login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "component": "microservicio-9",
+          "startDate": "2026-06-01",
+          "endDate": "2026-06-30",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OrangeHRM/admin.case.feature.@tc-01": "pending",
+          "OrangeHRM/admin.case.feature.@tc-02": "pending",
+          "OrangeHRM/admin.case.feature.@tc-03": "pending",
+          "OrangeHRM/admin.case.feature.@tc-04": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-01": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-02": "pending",
+          "OrangeHRM/dashboard.case.feature.@tc-01": "pending",
+          "OrangeHRM/dashboard.case.feature.@tc-02": "pending",
+          "OrangeHRM/directory.case.feature.@tc-01": "pending",
+          "OrangeHRM/directory.case.feature.@tc-02": "pending",
+          "OrangeHRM/leave.case.feature.@tc-01": "pending",
+          "OrangeHRM/leave.case.feature.@tc-02": "pending",
+          "OrangeHRM/leave.case.feature.@tc-03": "pending",
+          "OrangeHRM/login.case.feature.@tc-01": "pending",
+          "OrangeHRM/login.case.feature.@tc-02": "pending",
+          "OrangeHRM/login.case.feature.@tc-03": "pending",
+          "OrangeHRM/login.case.feature.@tc-04": "pending",
+          "OrangeHRM/login.case.feature.@tc-05": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-01": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-02": "pending",
+          "OrangeHRM/pim.case.feature.@tc-01": "pending",
+          "OrangeHRM/pim.case.feature.@tc-02": "pending",
+          "OrangeHRM/pim.case.feature.@tc-03": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-01": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-02": "pending",
+          "OrangeHRM/time.case.feature.@tc-01": "pending",
+          "OrangeHRM/time.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:13.596Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OrangeHRM-20260612_120000_5wtb8a.run.feature.@tr-12",
+      "path": "testruns/OrangeHRM-20260612_120000_5wtb8a.run.feature",
+      "tag": "@tr-12",
+      "attributes": {
+        "localHash": "3a090baa2efe2d0e0a9800b2a8dd20418f8dc2001f32d18fdf160fe86de82c3f",
+        "remoteId": "testform-demo:1344",
+        "issueNumber": 1344,
+        "createdAt": "2026-12-11T06:18:13Z",
+        "updatedAt": "2026-12-11T06:18:13Z",
+        "title": "OrangeHRM-20260612_120000_5wtb8a",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **27** | **27** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1293 Verificar la visibilidad de todos los widgets principales | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-01` | #1291 Publicar un estado en el muro | `buzz.case.feature` |\n| ⏳ Pending | `@tc-01` | #1297 Solicitar un permiso con días disponibles | `leave.case.feature` |\n| ⏳ Pending | `@tc-01` | #1305 Actualizar información de contacto | `my_info.case.feature` |\n| ⏳ Pending | `@tc-01` | #1295 Búsqueda exitosa de un empleado | `directory.case.feature` |\n| ⏳ Pending | `@tc-01` | #1307 Agregar un nuevo empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-01` | #1312 Realizar \"Punch In\" (Registro de entrada) | `time.case.feature` |\n| ⏳ Pending | `@tc-01` | #1300 Inicio de sesión exitoso con credenciales válidas | `login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1310 Crear una nueva vacante | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-01` | #1287 Buscar un usuario existente por nombre de usuario | `admin.case.feature` |\n| ⏳ Pending | `@tc-02` | #1294 Acceso rápido mediante los iconos de Quick Launch | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-02` | #1292 Dar 'Me gusta' a una publicación | `buzz.case.feature` |\n| ⏳ Pending | `@tc-02` | #1298 Asignar permisos desde el rol de administrador | `leave.case.feature` |\n| ⏳ Pending | `@tc-02` | #1306 Agregar contacto de emergencia | `my_info.case.feature` |\n| ⏳ Pending | `@tc-02` | #1296 Filtrar por puesto de trabajo (Job Title) | `directory.case.feature` |\n| ⏳ Pending | `@tc-02` | #1308 Buscar un empleado por nombre | `pim.case.feature` |\n| ⏳ Pending | `@tc-02` | #1313 Crear y enviar una hoja de tiempo (Timesheet) | `time.case.feature` |\n| ⏳ Pending | `@tc-02` | #1301 Inicio de sesión fallido por credenciales incorrectas | `login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1311 Agregar un candidato nuevo | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-02` | #1288 Buscar y filtrar usuarios por Rol y Estado | `admin.case.feature` |\n| ⏳ Pending | `@tc-03` | #1299 Aprobar una solicitud de permiso pendiente | `leave.case.feature` |\n| ⏳ Pending | `@tc-03` | #1309 Eliminar un registro de empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-03` | #1302 Intento de inicio de sesión con campos requeridos vacíos | `login.case.feature` |\n| ⏳ Pending | `@tc-03` | #1289 Limpiar filtros de búsqueda | `admin.case.feature` |\n| ⏳ Pending | `@tc-04` | #1303 Redirección para recuperar contraseña | `login.case.feature` |\n| ⏳ Pending | `@tc-04` | #1290 Agregar un nuevo usuario del sistema | `admin.case.feature` |\n| ⏳ Pending | `@tc-05` | #1304 Redirección al sitio oficial de OrangeHRM | `login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "component": "microservicio-9",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OrangeHRM/dashboard.case.feature.@tc-01": "pending",
+          "OrangeHRM/dashboard.case.feature.@tc-02": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-01": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-02": "pending",
+          "OrangeHRM/leave.case.feature.@tc-01": "pending",
+          "OrangeHRM/leave.case.feature.@tc-02": "pending",
+          "OrangeHRM/leave.case.feature.@tc-03": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-01": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-02": "pending",
+          "OrangeHRM/directory.case.feature.@tc-01": "pending",
+          "OrangeHRM/directory.case.feature.@tc-02": "pending",
+          "OrangeHRM/pim.case.feature.@tc-01": "pending",
+          "OrangeHRM/pim.case.feature.@tc-02": "pending",
+          "OrangeHRM/pim.case.feature.@tc-03": "pending",
+          "OrangeHRM/time.case.feature.@tc-01": "pending",
+          "OrangeHRM/time.case.feature.@tc-02": "pending",
+          "OrangeHRM/login.case.feature.@tc-01": "pending",
+          "OrangeHRM/login.case.feature.@tc-02": "pending",
+          "OrangeHRM/login.case.feature.@tc-03": "pending",
+          "OrangeHRM/login.case.feature.@tc-04": "pending",
+          "OrangeHRM/login.case.feature.@tc-05": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-01": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-02": "pending",
+          "OrangeHRM/admin.case.feature.@tc-01": "pending",
+          "OrangeHRM/admin.case.feature.@tc-02": "pending",
+          "OrangeHRM/admin.case.feature.@tc-03": "pending",
+          "OrangeHRM/admin.case.feature.@tc-04": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:16.000Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OrangeHRM-20260612_120001_85ddc4.run.feature.@tr-13",
+      "path": "testruns/OrangeHRM-20260612_120001_85ddc4.run.feature",
+      "tag": "@tr-13",
+      "attributes": {
+        "localHash": "550d226253ddec15e2c5bbc1162f1edd9030ac8740907f04bff98fcdae3a050d",
+        "remoteId": "testform-demo:1345",
+        "issueNumber": 1345,
+        "createdAt": "2026-12-11T06:18:16Z",
+        "updatedAt": "2026-12-11T06:18:16Z",
+        "title": "OrangeHRM-20260612_120001_85ddc4",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **10** | **10** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1293 Verificar la visibilidad de todos los widgets principales | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-01` | #1291 Publicar un estado en el muro | `buzz.case.feature` |\n| ⏳ Pending | `@tc-01` | #1297 Solicitar un permiso con días disponibles | `leave.case.feature` |\n| ⏳ Pending | `@tc-01` | #1305 Actualizar información de contacto | `my_info.case.feature` |\n| ⏳ Pending | `@tc-01` | #1295 Búsqueda exitosa de un empleado | `directory.case.feature` |\n| ⏳ Pending | `@tc-01` | #1307 Agregar un nuevo empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-01` | #1312 Realizar \"Punch In\" (Registro de entrada) | `time.case.feature` |\n| ⏳ Pending | `@tc-01` | #1300 Inicio de sesión exitoso con credenciales válidas | `login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1310 Crear una nueva vacante | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-01` | #1287 Buscar un usuario existente por nombre de usuario | `admin.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "component": "microservicio-9",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OrangeHRM/dashboard.case.feature.@tc-01": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-01": "pending",
+          "OrangeHRM/leave.case.feature.@tc-01": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-01": "pending",
+          "OrangeHRM/directory.case.feature.@tc-01": "pending",
+          "OrangeHRM/pim.case.feature.@tc-01": "pending",
+          "OrangeHRM/time.case.feature.@tc-01": "pending",
+          "OrangeHRM/login.case.feature.@tc-01": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-01": "pending",
+          "OrangeHRM/admin.case.feature.@tc-01": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:18.767Z"
+    },
+    {
+      "type": "testrun",
+      "address": "OrangeHRM-20260612_120002_4dusjo.run.feature.@tr-14",
+      "path": "testruns/OrangeHRM-20260612_120002_4dusjo.run.feature",
+      "tag": "@tr-14",
+      "attributes": {
+        "localHash": "c73a9e75f9c083f121aaf97a5d8312059e067ddc84cde4c0328efff6f04e077d",
+        "remoteId": "testform-demo:1346",
+        "issueNumber": 1346,
+        "createdAt": "2026-12-11T06:18:19Z",
+        "updatedAt": "2026-12-11T06:18:19Z",
+        "title": "OrangeHRM-20260612_120002_4dusjo",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **27** | **27** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1293 Verificar la visibilidad de todos los widgets principales | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-01` | #1291 Publicar un estado en el muro | `buzz.case.feature` |\n| ⏳ Pending | `@tc-01` | #1297 Solicitar un permiso con días disponibles | `leave.case.feature` |\n| ⏳ Pending | `@tc-01` | #1305 Actualizar información de contacto | `my_info.case.feature` |\n| ⏳ Pending | `@tc-01` | #1295 Búsqueda exitosa de un empleado | `directory.case.feature` |\n| ⏳ Pending | `@tc-01` | #1307 Agregar un nuevo empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-01` | #1312 Realizar \"Punch In\" (Registro de entrada) | `time.case.feature` |\n| ⏳ Pending | `@tc-01` | #1300 Inicio de sesión exitoso con credenciales válidas | `login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1310 Crear una nueva vacante | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-01` | #1287 Buscar un usuario existente por nombre de usuario | `admin.case.feature` |\n| ⏳ Pending | `@tc-02` | #1294 Acceso rápido mediante los iconos de Quick Launch | `dashboard.case.feature` |\n| ⏳ Pending | `@tc-02` | #1292 Dar 'Me gusta' a una publicación | `buzz.case.feature` |\n| ⏳ Pending | `@tc-02` | #1298 Asignar permisos desde el rol de administrador | `leave.case.feature` |\n| ⏳ Pending | `@tc-02` | #1306 Agregar contacto de emergencia | `my_info.case.feature` |\n| ⏳ Pending | `@tc-02` | #1296 Filtrar por puesto de trabajo (Job Title) | `directory.case.feature` |\n| ⏳ Pending | `@tc-02` | #1308 Buscar un empleado por nombre | `pim.case.feature` |\n| ⏳ Pending | `@tc-02` | #1313 Crear y enviar una hoja de tiempo (Timesheet) | `time.case.feature` |\n| ⏳ Pending | `@tc-02` | #1301 Inicio de sesión fallido por credenciales incorrectas | `login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1311 Agregar un candidato nuevo | `recruitment.case.feature` |\n| ⏳ Pending | `@tc-02` | #1288 Buscar y filtrar usuarios por Rol y Estado | `admin.case.feature` |\n| ⏳ Pending | `@tc-03` | #1299 Aprobar una solicitud de permiso pendiente | `leave.case.feature` |\n| ⏳ Pending | `@tc-03` | #1309 Eliminar un registro de empleado | `pim.case.feature` |\n| ⏳ Pending | `@tc-03` | #1302 Intento de inicio de sesión con campos requeridos vacíos | `login.case.feature` |\n| ⏳ Pending | `@tc-03` | #1289 Limpiar filtros de búsqueda | `admin.case.feature` |\n| ⏳ Pending | `@tc-04` | #1303 Redirección para recuperar contraseña | `login.case.feature` |\n| ⏳ Pending | `@tc-04` | #1290 Agregar un nuevo usuario del sistema | `admin.case.feature` |\n| ⏳ Pending | `@tc-05` | #1304 Redirección al sitio oficial de OrangeHRM | `login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "component": "microservicio-9",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "OrangeHRM/dashboard.case.feature.@tc-01": "pending",
+          "OrangeHRM/dashboard.case.feature.@tc-02": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-01": "pending",
+          "OrangeHRM/buzz.case.feature.@tc-02": "pending",
+          "OrangeHRM/leave.case.feature.@tc-01": "pending",
+          "OrangeHRM/leave.case.feature.@tc-02": "pending",
+          "OrangeHRM/leave.case.feature.@tc-03": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-01": "pending",
+          "OrangeHRM/my_info.case.feature.@tc-02": "pending",
+          "OrangeHRM/directory.case.feature.@tc-01": "pending",
+          "OrangeHRM/directory.case.feature.@tc-02": "pending",
+          "OrangeHRM/pim.case.feature.@tc-01": "pending",
+          "OrangeHRM/pim.case.feature.@tc-02": "pending",
+          "OrangeHRM/pim.case.feature.@tc-03": "pending",
+          "OrangeHRM/time.case.feature.@tc-01": "pending",
+          "OrangeHRM/time.case.feature.@tc-02": "pending",
+          "OrangeHRM/login.case.feature.@tc-01": "pending",
+          "OrangeHRM/login.case.feature.@tc-02": "pending",
+          "OrangeHRM/login.case.feature.@tc-03": "pending",
+          "OrangeHRM/login.case.feature.@tc-04": "pending",
+          "OrangeHRM/login.case.feature.@tc-05": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-01": "pending",
+          "OrangeHRM/recruitment.case.feature.@tc-02": "pending",
+          "OrangeHRM/admin.case.feature.@tc-01": "pending",
+          "OrangeHRM/admin.case.feature.@tc-02": "pending",
+          "OrangeHRM/admin.case.feature.@tc-03": "pending",
+          "OrangeHRM/admin.case.feature.@tc-04": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:21.174Z"
+    },
+    {
+      "type": "testrun",
+      "address": "ParaBank-20260611_155609_da5690.run.feature.@tr-4",
+      "path": "testruns/ParaBank-20260611_155609_da5690.run.feature",
+      "tag": "@tr-4",
+      "attributes": {
+        "localHash": "97063ae56b4e4890538f2da681dcc75c8e840a414ba2707e7247253512d65df5",
+        "remoteId": "testform-demo:1347",
+        "issueNumber": 1347,
+        "createdAt": "2026-12-11T06:18:21Z",
+        "updatedAt": "2026-12-11T06:18:21Z",
+        "title": "ParaBank-20260611_155609_da5690",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **9** | **9** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1314 Abrir una nueva cuenta bancaria | `account_services.case.feature` |\n| ⏳ Pending | `@tc-01` | #1316 Solicitar un préstamo exitosamente | `loan.case.feature` |\n| ⏳ Pending | `@tc-01` | #1318 Registrar un nuevo usuario exitosamente | `register_login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1321 Transferir fondos entre cuentas | `transactions.case.feature` |\n| ⏳ Pending | `@tc-02` | #1315 Visualizar el resumen de las cuentas (Accounts Overview) | `account_services.case.feature` |\n| ⏳ Pending | `@tc-02` | #1317 Rechazo de préstamo por monto excesivo | `loan.case.feature` |\n| ⏳ Pending | `@tc-02` | #1319 Iniciar sesión con credenciales válidas | `register_login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1322 Realizar un pago de servicios (Bill Pay) | `transactions.case.feature` |\n| ⏳ Pending | `@tc-03` | #1320 Error al iniciar sesión con credenciales inválidas | `register_login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "component": "microservicio-4",
+          "startDate": "2026-06-05",
+          "endDate": "2026-06-16",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "ParaBank/account_services.case.feature.@tc-01": "pending",
+          "ParaBank/account_services.case.feature.@tc-02": "pending",
+          "ParaBank/loan.case.feature.@tc-01": "pending",
+          "ParaBank/loan.case.feature.@tc-02": "pending",
+          "ParaBank/register_login.case.feature.@tc-01": "pending",
+          "ParaBank/register_login.case.feature.@tc-02": "pending",
+          "ParaBank/register_login.case.feature.@tc-03": "pending",
+          "ParaBank/transactions.case.feature.@tc-01": "pending",
+          "ParaBank/transactions.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:23.896Z"
+    },
+    {
+      "type": "testrun",
+      "address": "ParaBank-20260612_120000_7l14q3.run.feature.@tr-15",
+      "path": "testruns/ParaBank-20260612_120000_7l14q3.run.feature",
+      "tag": "@tr-15",
+      "attributes": {
+        "localHash": "6c7b9cfec549c403284f5e96c897a5822f5b615bf594e6effa8bc09222e4a5a1",
+        "remoteId": "testform-demo:1348",
+        "issueNumber": 1348,
+        "createdAt": "2026-12-11T06:18:24Z",
+        "updatedAt": "2026-12-11T06:18:24Z",
+        "title": "ParaBank-20260612_120000_7l14q3",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **9** | **9** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1318 Registrar un nuevo usuario exitosamente | `register_login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1321 Transferir fondos entre cuentas | `transactions.case.feature` |\n| ⏳ Pending | `@tc-01` | #1314 Abrir una nueva cuenta bancaria | `account_services.case.feature` |\n| ⏳ Pending | `@tc-01` | #1316 Solicitar un préstamo exitosamente | `loan.case.feature` |\n| ⏳ Pending | `@tc-02` | #1319 Iniciar sesión con credenciales válidas | `register_login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1322 Realizar un pago de servicios (Bill Pay) | `transactions.case.feature` |\n| ⏳ Pending | `@tc-02` | #1315 Visualizar el resumen de las cuentas (Accounts Overview) | `account_services.case.feature` |\n| ⏳ Pending | `@tc-02` | #1317 Rechazo de préstamo por monto excesivo | `loan.case.feature` |\n| ⏳ Pending | `@tc-03` | #1320 Error al iniciar sesión con credenciales inválidas | `register_login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "component": "microservicio-4",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "ParaBank/register_login.case.feature.@tc-01": "pending",
+          "ParaBank/register_login.case.feature.@tc-02": "pending",
+          "ParaBank/register_login.case.feature.@tc-03": "pending",
+          "ParaBank/transactions.case.feature.@tc-01": "pending",
+          "ParaBank/transactions.case.feature.@tc-02": "pending",
+          "ParaBank/account_services.case.feature.@tc-01": "pending",
+          "ParaBank/account_services.case.feature.@tc-02": "pending",
+          "ParaBank/loan.case.feature.@tc-01": "pending",
+          "ParaBank/loan.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:26.356Z"
+    },
+    {
+      "type": "testrun",
+      "address": "ParaBank-20260612_120001_vjb5b7.run.feature.@tr-16",
+      "path": "testruns/ParaBank-20260612_120001_vjb5b7.run.feature",
+      "tag": "@tr-16",
+      "attributes": {
+        "localHash": "dac7686eeaceceba246fc62cc7ff312202eff809c317533b1a82819cfd4d09e0",
+        "remoteId": "testform-demo:1349",
+        "issueNumber": 1349,
+        "createdAt": "2026-12-11T06:18:26Z",
+        "updatedAt": "2026-12-11T06:18:26Z",
+        "title": "ParaBank-20260612_120001_vjb5b7",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **4** | **4** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1318 Registrar un nuevo usuario exitosamente | `register_login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1321 Transferir fondos entre cuentas | `transactions.case.feature` |\n| ⏳ Pending | `@tc-01` | #1314 Abrir una nueva cuenta bancaria | `account_services.case.feature` |\n| ⏳ Pending | `@tc-01` | #1316 Solicitar un préstamo exitosamente | `loan.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "component": "microservicio-4",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "ParaBank/register_login.case.feature.@tc-01": "pending",
+          "ParaBank/transactions.case.feature.@tc-01": "pending",
+          "ParaBank/account_services.case.feature.@tc-01": "pending",
+          "ParaBank/loan.case.feature.@tc-01": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:28.920Z"
+    },
+    {
+      "type": "testrun",
+      "address": "ParaBank-20260612_120002_jziiea.run.feature.@tr-17",
+      "path": "testruns/ParaBank-20260612_120002_jziiea.run.feature",
+      "tag": "@tr-17",
+      "attributes": {
+        "localHash": "f5a58f191b111bc5f7c2abcbe6b8ff144ee28287a604b4991d76cc975877e203",
+        "remoteId": "testform-demo:1350",
+        "issueNumber": 1350,
+        "createdAt": "2026-12-11T06:18:29Z",
+        "updatedAt": "2026-12-11T06:18:29Z",
+        "title": "ParaBank-20260612_120002_jziiea",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **9** | **9** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1318 Registrar un nuevo usuario exitosamente | `register_login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1321 Transferir fondos entre cuentas | `transactions.case.feature` |\n| ⏳ Pending | `@tc-01` | #1314 Abrir una nueva cuenta bancaria | `account_services.case.feature` |\n| ⏳ Pending | `@tc-01` | #1316 Solicitar un préstamo exitosamente | `loan.case.feature` |\n| ⏳ Pending | `@tc-02` | #1319 Iniciar sesión con credenciales válidas | `register_login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1322 Realizar un pago de servicios (Bill Pay) | `transactions.case.feature` |\n| ⏳ Pending | `@tc-02` | #1315 Visualizar el resumen de las cuentas (Accounts Overview) | `account_services.case.feature` |\n| ⏳ Pending | `@tc-02` | #1317 Rechazo de préstamo por monto excesivo | `loan.case.feature` |\n| ⏳ Pending | `@tc-03` | #1320 Error al iniciar sesión con credenciales inválidas | `register_login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "component": "microservicio-4",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "ParaBank/register_login.case.feature.@tc-01": "pending",
+          "ParaBank/register_login.case.feature.@tc-02": "pending",
+          "ParaBank/register_login.case.feature.@tc-03": "pending",
+          "ParaBank/transactions.case.feature.@tc-01": "pending",
+          "ParaBank/transactions.case.feature.@tc-02": "pending",
+          "ParaBank/account_services.case.feature.@tc-01": "pending",
+          "ParaBank/account_services.case.feature.@tc-02": "pending",
+          "ParaBank/loan.case.feature.@tc-01": "pending",
+          "ParaBank/loan.case.feature.@tc-02": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:31.672Z"
+    },
+    {
+      "type": "testrun",
+      "address": "SauceDemo-20260611_155620_2598ef.run.feature.@tr-5",
+      "path": "testruns/SauceDemo-20260611_155620_2598ef.run.feature",
+      "tag": "@tr-5",
+      "attributes": {
+        "localHash": "3d6616d9e808b227291874bc7a695a4e920f2c55ecf1f70a35803ef38776ca65",
+        "remoteId": "testform-demo:1351",
+        "issueNumber": 1351,
+        "createdAt": "2026-12-11T06:18:31Z",
+        "updatedAt": "2026-12-11T06:18:31Z",
+        "title": "SauceDemo-20260611_155620_2598ef",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **12** | **12** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1323 Visualizar los productos agregados | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1326 Llenar información de envío exitosamente | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1329 Iniciar sesión exitosamente con usuario estándar | `login.case.feature` |\n| ⏳ Pending | `@tc-01` | #1332 Agregar un producto al carrito | `products.case.feature` |\n| ⏳ Pending | `@tc-02` | #1324 Remover un producto desde el carrito | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1327 Validar error por falta de información de envío | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1330 Iniciar sesión con un usuario bloqueado | `login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1333 Remover un producto desde la página de inventario | `products.case.feature` |\n| ⏳ Pending | `@tc-03` | #1325 Continuar comprando desde el carrito | `cart.case.feature` |\n| ⏳ Pending | `@tc-03` | #1328 Finalizar compra exitosamente | `checkout.case.feature` |\n| ⏳ Pending | `@tc-03` | #1331 Error al iniciar sesión sin credenciales | `login.case.feature` |\n| ⏳ Pending | `@tc-03` | #1334 Ordenar productos usando el filtro | `products.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "component": "microservicio-7",
+          "startDate": "2026-06-15",
+          "endDate": "2026-06-18",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "SauceDemo/cart.case.feature.@tc-01": "pending",
+          "SauceDemo/cart.case.feature.@tc-02": "pending",
+          "SauceDemo/cart.case.feature.@tc-03": "pending",
+          "SauceDemo/checkout.case.feature.@tc-01": "pending",
+          "SauceDemo/checkout.case.feature.@tc-02": "pending",
+          "SauceDemo/checkout.case.feature.@tc-03": "pending",
+          "SauceDemo/login.case.feature.@tc-01": "pending",
+          "SauceDemo/login.case.feature.@tc-02": "pending",
+          "SauceDemo/login.case.feature.@tc-03": "pending",
+          "SauceDemo/products.case.feature.@tc-01": "pending",
+          "SauceDemo/products.case.feature.@tc-02": "pending",
+          "SauceDemo/products.case.feature.@tc-03": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:34.156Z"
+    },
+    {
+      "type": "testrun",
+      "address": "SauceDemo-20260612_120000_qz3vjx.run.feature.@tr-18",
+      "path": "testruns/SauceDemo-20260612_120000_qz3vjx.run.feature",
+      "tag": "@tr-18",
+      "attributes": {
+        "localHash": "9692eee2acd806db947bfba05ade4796bf891c4a002831bbaea0c894948066dd",
+        "remoteId": "testform-demo:1352",
+        "issueNumber": 1352,
+        "createdAt": "2026-12-11T06:18:34Z",
+        "updatedAt": "2026-12-11T06:18:34Z",
+        "title": "SauceDemo-20260612_120000_qz3vjx",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **12** | **12** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⏳ Pending | `@tc-01` | #1332 Agregar un producto al carrito | `products.case.feature` |\n| ⏳ Pending | `@tc-01` | #1326 Llenar información de envío exitosamente | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1323 Visualizar los productos agregados | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1329 Iniciar sesión exitosamente con usuario estándar | `login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1333 Remover un producto desde la página de inventario | `products.case.feature` |\n| ⏳ Pending | `@tc-02` | #1327 Validar error por falta de información de envío | `checkout.case.feature` |\n| ⏳ Pending | `@tc-02` | #1324 Remover un producto desde el carrito | `cart.case.feature` |\n| ⏳ Pending | `@tc-02` | #1330 Iniciar sesión con un usuario bloqueado | `login.case.feature` |\n| ⏳ Pending | `@tc-03` | #1334 Ordenar productos usando el filtro | `products.case.feature` |\n| ⏳ Pending | `@tc-03` | #1328 Finalizar compra exitosamente | `checkout.case.feature` |\n| ⏳ Pending | `@tc-03` | #1325 Continuar comprando desde el carrito | `cart.case.feature` |\n| ⏳ Pending | `@tc-03` | #1331 Error al iniciar sesión sin credenciales | `login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "component": "microservicio-7",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "pending",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "pending",
+        "testcases": {
+          "SauceDemo/products.case.feature.@tc-01": "pending",
+          "SauceDemo/products.case.feature.@tc-02": "pending",
+          "SauceDemo/products.case.feature.@tc-03": "pending",
+          "SauceDemo/checkout.case.feature.@tc-01": "pending",
+          "SauceDemo/checkout.case.feature.@tc-02": "pending",
+          "SauceDemo/checkout.case.feature.@tc-03": "pending",
+          "SauceDemo/cart.case.feature.@tc-01": "pending",
+          "SauceDemo/cart.case.feature.@tc-02": "pending",
+          "SauceDemo/cart.case.feature.@tc-03": "pending",
+          "SauceDemo/login.case.feature.@tc-01": "pending",
+          "SauceDemo/login.case.feature.@tc-02": "pending",
+          "SauceDemo/login.case.feature.@tc-03": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:36.467Z"
+    },
+    {
+      "type": "testrun",
+      "address": "SauceDemo-20260612_120001_ah4sw0.run.feature.@tr-19",
+      "path": "testruns/SauceDemo-20260612_120001_ah4sw0.run.feature",
+      "tag": "@tr-19",
+      "attributes": {
+        "localHash": "8bbf9fe93e8261d7a2da09811a6c4eec7c3f6a13689153f3215e7a2745b4bf4a",
+        "remoteId": "testform-demo:1353",
+        "issueNumber": 1353,
+        "createdAt": "2026-12-11T06:18:36Z",
+        "updatedAt": "2026-12-11T06:18:36Z",
+        "title": "SauceDemo-20260612_120001_ah4sw0",
+        "body": "### ⚠️ **AMBIGUOUS** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **1** | **0** | **0** | **3** | **4** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| ⚠️ Ambiguous | `@tc-01` | #1332 Agregar un producto al carrito | `products.case.feature` |\n| ⏳ Pending | `@tc-01` | #1326 Llenar información de envío exitosamente | `checkout.case.feature` |\n| ⏳ Pending | `@tc-01` | #1323 Visualizar los productos agregados | `cart.case.feature` |\n| ⏳ Pending | `@tc-01` | #1329 Iniciar sesión exitosamente con usuario estándar | `login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "component": "microservicio-7",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "Status": "ambiguous",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "ambiguous",
+        "testcases": {
+          "SauceDemo/products.case.feature.@tc-01": "ambiguous",
+          "SauceDemo/checkout.case.feature.@tc-01": "pending",
+          "SauceDemo/cart.case.feature.@tc-01": "pending",
+          "SauceDemo/login.case.feature.@tc-01": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:38.847Z"
+    },
+    {
+      "type": "testrun",
+      "address": "SauceDemo-20260612_120002_gp1yim.run.feature.@tr-20",
+      "path": "testruns/SauceDemo-20260612_120002_gp1yim.run.feature",
+      "tag": "@tr-20",
+      "attributes": {
+        "localHash": "4e723c797737de4d3a9937d39b71f0364a86cc3625e4ee76db6ff768f0b64d40",
+        "remoteId": "testform-demo:1354",
+        "issueNumber": 1354,
+        "createdAt": "2026-12-11T06:18:39Z",
+        "updatedAt": "2026-12-11T06:18:39Z",
+        "title": "SauceDemo-20260612_120002_gp1yim",
+        "body": "### 🔴 **FAILED** &nbsp;•&nbsp; **Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **4** | **2** | **0** | **1** | **4** | **1** | **12** |\n\n### 📋 Test Cases Execution\n\n| Status | ID | Test Case | Origin |\n| :---: | :---: | :--- | :--- |\n| 🔴 Failed | `@tc-01` | #1332 Agregar un producto al carrito | `products.case.feature` |\n| 🟢 Passed | `@tc-01` | #1326 Llenar información de envío exitosamente | `checkout.case.feature` |\n| 🟢 Passed | `@tc-01` | #1323 Visualizar los productos agregados | `cart.case.feature` |\n| 🟡 Skipped | `@tc-01` | #1329 Iniciar sesión exitosamente con usuario estándar | `login.case.feature` |\n| ⏳ Pending | `@tc-02` | #1333 Remover un producto desde la página de inventario | `products.case.feature` |\n| 🔴 Failed | `@tc-02` | #1327 Validar error por falta de información de envío | `checkout.case.feature` |\n| 🟢 Passed | `@tc-02` | #1324 Remover un producto desde el carrito | `cart.case.feature` |\n| 🚫 Blocked | `@tc-02` | #1330 Iniciar sesión con un usuario bloqueado | `login.case.feature` |\n| 🟡 Skipped | `@tc-03` | #1334 Ordenar productos usando el filtro | `products.case.feature` |\n| 🟢 Passed | `@tc-03` | #1328 Finalizar compra exitosamente | `checkout.case.feature` |\n| 🟡 Skipped | `@tc-03` | #1325 Continuar comprando desde el carrito | `cart.case.feature` |\n| 🟡 Skipped | `@tc-03` | #1331 Error al iniciar sesión sin credenciales | `login.case.feature` |",
+        "labels": [
+          "testrun"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "startDate": "2026-06-12",
+          "endDate": "2026-06-19",
+          "component": "microservicio-7",
+          "Status": "failed",
+          "priority": "@medium",
+          "sprint": "Sprint 3",
+          "quarter": "Q2"
+        },
+        "status": "failed",
+        "testcases": {
+          "SauceDemo/products.case.feature.@tc-01": "failed",
+          "SauceDemo/products.case.feature.@tc-02": "pending",
+          "SauceDemo/products.case.feature.@tc-03": "skipped",
+          "SauceDemo/checkout.case.feature.@tc-01": "passed",
+          "SauceDemo/checkout.case.feature.@tc-02": "failed",
+          "SauceDemo/checkout.case.feature.@tc-03": "passed",
+          "SauceDemo/cart.case.feature.@tc-01": "passed",
+          "SauceDemo/cart.case.feature.@tc-02": "passed",
+          "SauceDemo/cart.case.feature.@tc-03": "skipped",
+          "SauceDemo/login.case.feature.@tc-01": "skipped",
+          "SauceDemo/login.case.feature.@tc-02": "blocked",
+          "SauceDemo/login.case.feature.@tc-03": "skipped"
+        }
+      },
+      "lastApplied": "2026-12-11T06:18:41.197Z"
     }
   ],
   "outputs": {}
