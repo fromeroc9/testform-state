@@ -1,9 +1,1964 @@
 {
   "version": "1.0",
-  "serial": 86,
+  "serial": 87,
   "lineage": "fd274d7c-ad14-4294-bc84-ca527701346d",
-  "lastSync": "2026-12-11T06:05:58.532Z",
+  "lastSync": "2026-12-11T06:09:01.085Z",
   "provider": "github",
-  "resources": [],
+  "resources": [
+    {
+      "type": "testcase",
+      "address": "magento.cart.case.feature.@tc-01",
+      "path": "testcase/Magento/cart.case.feature",
+      "tag": "@tc-01",
+      "namespace": "magento",
+      "attributes": {
+        "localHash": "806d908fab48d6b9dfbe14abedcc577e8df8ab960871cdcfe427c4e8fb0a9fd3",
+        "remoteId": "testform-demo:1270",
+        "issueNumber": 1270,
+        "createdAt": "2026-12-11T06:06:01Z",
+        "updatedAt": "2026-12-11T06:06:01Z",
+        "title": "Validar error al agregar al carrito sin seleccionar atributos",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de detalles de una chaqueta (ej. \"Proteus Fitness Jackshirt\")\nWhen el usuario hace clic en el botón \"Add to Cart\" sin seleccionar ninguna talla ni color\nThen el sistema resalta los bloques de atributos\nAnd muestra el mensaje de validación \"This is a required field.\" debajo de Talla (Size) y Color\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "cart",
+          "priority": "@low",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:04.195Z"
+    },
+    {
+      "type": "testcase",
+      "address": "magento.cart.case.feature.@tc-02",
+      "path": "testcase/Magento/cart.case.feature",
+      "tag": "@tc-02",
+      "namespace": "magento",
+      "attributes": {
+        "localHash": "727e293c2c0e621e85a3825972a2ab0e1d9f578b506ff150af28a81c8a72436f",
+        "remoteId": "testform-demo:1271",
+        "issueNumber": 1271,
+        "createdAt": "2026-12-11T06:06:04Z",
+        "updatedAt": "2026-12-11T06:06:04Z",
+        "title": "Agregar un producto configurable exitosamente al carrito",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de detalles de una chaqueta (ej. \"Proteus Fitness Jackshirt\")\nWhen el usuario hace clic para seleccionar la talla \"M\"\nAnd hace clic para seleccionar el color \"Blue\"\nAnd hace clic en el botón \"Add to Cart\"\nThen el sistema muestra un mensaje de éxito verde indicando \"You added Proteus Fitness Jackshirt to your shopping cart.\"\nAnd el contador numérico del ícono del carrito en la esquina superior derecha incrementa\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "cart",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:06.904Z"
+    },
+    {
+      "type": "testcase",
+      "address": "catalog.case.feature.@tc-01",
+      "path": "testcase/Magento/catalog.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "ba6a1d48842ef20f1cb0bf3dc92bc229d322626f239f5c02ab9834632f03e4c9",
+        "remoteId": "testform-demo:1272",
+        "issueNumber": 1272,
+        "createdAt": "2026-12-11T06:06:07Z",
+        "updatedAt": "2026-12-11T06:06:07Z",
+        "title": "Filtrar productos por atributos (Tamaño y Color)",
+        "body": "```gherkin\nGiven el usuario está en la página principal de la tienda\nWhen el usuario navega por el menú superior a \"Men\" > \"Tops\" > \"Jackets\"\nAnd despliega el filtro \"Size\" en la barra lateral y escoge la talla \"L\"\nAnd despliega el filtro \"Color\" en la barra lateral y escoge \"Black\"\nThen la lista de productos se actualiza automáticamente\nAnd solo se muestran chaquetas que estén disponibles en color negro y talla L\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "catalog",
+          "priority": "@low",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:09.766Z"
+    },
+    {
+      "type": "testcase",
+      "address": "catalog.case.feature.@tc-02",
+      "path": "testcase/Magento/catalog.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "80eac242917a09da822d2642f688b2785ef855339940ee3e104393fa829b6afb",
+        "remoteId": "testform-demo:1273",
+        "issueNumber": 1273,
+        "createdAt": "2026-12-11T06:06:10Z",
+        "updatedAt": "2026-12-11T06:06:10Z",
+        "title": "Búsqueda de productos desde la barra de búsqueda general",
+        "body": "```gherkin\nGiven el usuario está en la página principal de la tienda\nWhen el usuario escribe la palabra clave \"Yoga\" en la barra de búsqueda superior\nAnd presiona la tecla Enter o hace clic en el ícono de la lupa\nThen el sistema lo redirige a la página \"Search results for: 'Yoga'\"\nAnd se muestran productos relacionados como leggings de yoga, mats o tops\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "catalog",
+          "priority": "@low",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:12.741Z"
+    },
+    {
+      "type": "testcase",
+      "address": "magento.checkout.case.feature.@tc-01",
+      "path": "testcase/Magento/checkout.case.feature",
+      "tag": "@tc-01",
+      "namespace": "magento",
+      "attributes": {
+        "localHash": "a6f51f7241a71347941791c3128256994e32e89d0ae686f92cb40cf927c1393b",
+        "remoteId": "testform-demo:1274",
+        "issueNumber": 1274,
+        "createdAt": "2026-12-11T06:06:13Z",
+        "updatedAt": "2026-12-11T06:06:13Z",
+        "title": "Completar el paso de Envío (Shipping Step)",
+        "body": "```gherkin\nGiven el usuario tiene al menos un producto en su carrito\nAnd navega a la página principal de \"Checkout\"\nWhen el usuario ingresa su correo electrónico (si actúa como invitado)\nAnd ingresa su dirección de envío, ciudad, código postal y teléfono\nAnd selecciona un método de envío disponible (ej. \"Flat Rate - Fixed\")\nAnd hace clic en el botón \"Next\"\nThen el sistema avanza al segundo paso \"Review & Payments\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "checkout",
+          "priority": "@low",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:15.610Z"
+    },
+    {
+      "type": "testcase",
+      "address": "magento.checkout.case.feature.@tc-02",
+      "path": "testcase/Magento/checkout.case.feature",
+      "tag": "@tc-02",
+      "namespace": "magento",
+      "attributes": {
+        "localHash": "0595e486744398579c70ae41a79d8fbc7179d6b50895e1a821565ed22473ca7a",
+        "remoteId": "testform-demo:1275",
+        "issueNumber": 1275,
+        "createdAt": "2026-12-11T06:06:15Z",
+        "updatedAt": "2026-12-11T06:06:15Z",
+        "title": "Validar el resumen y realizar el pago (Payment Step)",
+        "body": "```gherkin\nGiven el usuario tiene al menos un producto en su carrito\nAnd navega a la página principal de \"Checkout\"\nGiven el usuario se encuentra en el paso de \"Review & Payments\"\nWhen revisa que la sección \"Ship To:\" contenga la dirección correcta\nAnd verifica el total final en la sección \"Order Summary\"\nAnd hace clic en el botón inferior \"Place Order\"\nThen la página finaliza el proceso mostrando el título \"Thank you for your purchase!\"\nAnd el sistema genera y muestra el número de orden (Ej. Order # 000001234)\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "checkout",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:18.166Z"
+    },
+    {
+      "type": "testcase",
+      "address": "customer.case.feature.@tc-01",
+      "path": "testcase/Magento/customer.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "b4a907dd207a133014c46b7f33650295ba09347ff00473d1ce61c38e8e58c0c8",
+        "remoteId": "testform-demo:1276",
+        "issueNumber": 1276,
+        "createdAt": "2026-12-11T06:06:18Z",
+        "updatedAt": "2026-12-11T06:06:18Z",
+        "title": "Crear una nueva cuenta de cliente exitosamente",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio de la tienda Magento Luma\nWhen el usuario hace clic en el enlace superior \"Create an Account\"\nAnd completa los campos de \"Personal Information\" (First Name, Last Name)\nAnd completa los campos de \"Sign-in Information\" (Email, Password, Confirm Password)\nAnd hace clic en el botón \"Create an Account\"\nThen el sistema lo redirige al panel \"My Account\"\nAnd muestra el mensaje de éxito \"Thank you for registering with Main Website Store.\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "Customer",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:20.835Z"
+    },
+    {
+      "type": "testcase",
+      "address": "customer.case.feature.@tc-02",
+      "path": "testcase/Magento/customer.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "0f798bbb22c2c91b6f1716af28811161ab5abebc83383f03e40e442a8e918d0e",
+        "remoteId": "testform-demo:1277",
+        "issueNumber": 1277,
+        "createdAt": "2026-12-11T06:06:21Z",
+        "updatedAt": "2026-12-11T06:06:21Z",
+        "title": "Iniciar sesión con una cuenta existente",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio de la tienda Magento Luma\nWhen el usuario hace clic en el enlace superior \"Sign In\"\nAnd ingresa su email registrado y contraseña en la página de Login\nAnd hace clic en el botón \"Sign In\"\nThen el sistema lo autentica correctamente\nAnd muestra el mensaje \"Welcome, [Nombre del Usuario]!\" en el encabezado de la página\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "module": "Customer",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:23.374Z"
+    },
+    {
+      "type": "testcase",
+      "address": "account.case.feature.@tc-01",
+      "path": "testcase/OpenCart/account.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "13174eb31f69a8939c3d5ca75449782cd23a5133820f884e64bc511cae8b6e61",
+        "remoteId": "testform-demo:1278",
+        "issueNumber": 1278,
+        "createdAt": "2026-12-11T06:06:24Z",
+        "updatedAt": "2026-12-11T06:06:24Z",
+        "title": "Iniciar sesión exitosamente",
+        "body": "```gherkin\nGiven el usuario navega a \"https://demo.opencart.com/index.php?route=account/login\"\nWhen el usuario ingresa su correo en el campo \"E-Mail Address\"\nAnd ingresa su contraseña en el campo \"Password\"\nAnd hace clic en el botón \"Login\"\nThen el sistema redirige a la página \"My Account\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Account",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:26.975Z"
+    },
+    {
+      "type": "testcase",
+      "address": "account.case.feature.@tc-02",
+      "path": "testcase/OpenCart/account.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "bba8d0dda457658d83484a89ce6742a202bb19fbf894b4378eb23f8ae319bb20",
+        "remoteId": "testform-demo:1279",
+        "issueNumber": 1279,
+        "createdAt": "2026-12-11T06:06:27Z",
+        "updatedAt": "2026-12-11T06:06:27Z",
+        "title": "Error de inicio de sesión por credenciales incorrectas",
+        "body": "```gherkin\nGiven el usuario navega a \"https://demo.opencart.com/index.php?route=account/login\"\nWhen el usuario ingresa credenciales inválidas\nAnd hace clic en \"Login\"\nThen el sistema muestra el mensaje de alerta \"Warning: No match for E-Mail Address and/or Password.\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Account",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:29.960Z"
+    },
+    {
+      "type": "testcase",
+      "address": "account.case.feature.@tc-03",
+      "path": "testcase/OpenCart/account.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "ce3183dc28aa902eb60ddbbe5b910b2e52e8b7ffcdc9d09af2bb34eca21f3fd3",
+        "remoteId": "testform-demo:1280",
+        "issueNumber": 1280,
+        "createdAt": "2026-12-11T06:06:30Z",
+        "updatedAt": "2026-12-11T06:06:30Z",
+        "title": "Registrar una nueva cuenta",
+        "body": "```gherkin\nGiven el usuario navega a \"https://demo.opencart.com/index.php?route=account/login\"\nWhen el usuario hace clic en el botón \"Continue\" bajo la sección \"New Customer\"\nAnd completa el formulario \"Register Account\" con datos personales y contraseña\nAnd acepta la Política de Privacidad (Privacy Policy)\nAnd hace clic en el botón \"Continue\"\nThen el sistema muestra la pantalla \"Your Account Has Been Created!\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Account",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:32.707Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OpenCart/cart.case.feature.@tc-01",
+      "path": "testcase/OpenCart/cart.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "ef0a1a07f63d4758850e84344b956075fc889d1c38e77b97a1c95e79d7671cd0",
+        "remoteId": "testform-demo:1281",
+        "issueNumber": 1281,
+        "createdAt": "2026-12-11T06:06:33Z",
+        "updatedAt": "2026-12-11T06:06:33Z",
+        "title": "Agregar producto al carrito desde la vista de resultados",
+        "body": "```gherkin\nGiven el usuario ha buscado y encontrado el producto \"iPhone\" en la tienda\nWhen el usuario hace clic en el botón \"Add to Cart\" del producto \"iPhone\"\nThen el sistema muestra una alerta de éxito indicando \"Success: You have added iPhone to your shopping cart!\"\nAnd el botón negro superior del carrito (Mini Cart) actualiza el total de ítems y el monto (ej. \"1 item(s)\")\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Cart",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:35.575Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OpenCart/cart.case.feature.@tc-02",
+      "path": "testcase/OpenCart/cart.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "f3d2b3479fecf3c24c163b0048dd278aa31b781ceb657088017b42b6dc329747",
+        "remoteId": "testform-demo:1282",
+        "issueNumber": 1282,
+        "createdAt": "2026-12-11T06:06:36Z",
+        "updatedAt": "2026-12-11T06:06:36Z",
+        "title": "Visualizar y actualizar contenido del carrito de compras",
+        "body": "```gherkin\nGiven el usuario ha buscado y encontrado el producto \"iPhone\" en la tienda\nGiven el usuario tiene al menos un producto en el carrito\nWhen hace clic en el enlace \"Shopping Cart\" ubicado en la barra superior\nThen se muestra la tabla con el nombre del producto, modelo, cantidad y precio unitario/total\nWhen el usuario cambia la cantidad a \"2\" y presiona el botón \"Update\"\nThen el sistema muestra un mensaje indicando \"Success: You have modified your shopping cart!\"\nAnd el precio total se recalcula correctamente\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Cart",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:38.239Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OpenCart/checkout.case.feature.@tc-01",
+      "path": "testcase/OpenCart/checkout.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "65bfb61e02df3338339ec16c6de7f60274b6861e310c080b5f6486121d2dbb85",
+        "remoteId": "testform-demo:1283",
+        "issueNumber": 1283,
+        "createdAt": "2026-12-11T06:06:38Z",
+        "updatedAt": "2026-12-11T06:06:38Z",
+        "title": "Completar la compra como invitado (Guest Checkout)",
+        "body": "```gherkin\nGiven el usuario tiene productos en su carrito\nAnd navega a la página de \"Checkout\" haciendo clic en el enlace superior\nWhen el usuario selecciona la opción \"Guest Checkout\" en la sección \"Checkout Options\"\nAnd hace clic en \"Continue\"\nAnd llena los datos personales requeridos en \"Billing Details\"\nAnd selecciona un método de envío (Flat Shipping Rate)\nAnd selecciona el método de pago (Cash On Delivery)\nAnd marca la casilla para aceptar los Términos y Condiciones\nAnd hace clic en \"Confirm Order\"\nThen el sistema muestra la pantalla final \"Your order has been placed!\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Checkout",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:41.102Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OpenCart/checkout.case.feature.@tc-02",
+      "path": "testcase/OpenCart/checkout.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "2c6adbbe9574962f67bcd3cec9e38a1eaefa9ac7b027ab656c4c28161b3554cc",
+        "remoteId": "testform-demo:1284",
+        "issueNumber": 1284,
+        "createdAt": "2026-12-11T06:06:41Z",
+        "updatedAt": "2026-12-11T06:06:41Z",
+        "title": "Error al procesar el pago por no aceptar los términos",
+        "body": "```gherkin\nGiven el usuario tiene productos en su carrito\nAnd navega a la página de \"Checkout\" haciendo clic en el enlace superior\nWhen el usuario llega al paso de \"Payment Method\"\nAnd desmarca o no acepta la casilla de los Términos y Condiciones\nAnd hace clic en \"Continue\"\nThen el sistema muestra una advertencia indicando \"Warning: You must agree to the Terms & Conditions!\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Checkout",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:44.283Z"
+    },
+    {
+      "type": "testcase",
+      "address": "shopping.case.feature.@tc-01",
+      "path": "testcase/OpenCart/shopping.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "7c8416e8902b652c31165d8397acde78df6be5831183c7b1f9bbb3631ef2ae9b",
+        "remoteId": "testform-demo:1285",
+        "issueNumber": 1285,
+        "createdAt": "2026-12-11T06:06:44Z",
+        "updatedAt": "2026-12-11T06:06:44Z",
+        "title": "Buscar un producto específico",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio de OpenCart\nWhen el usuario ingresa \"MacBook\" en la barra de búsqueda superior\nAnd hace clic en el ícono de la lupa (Buscar)\nThen la página de resultados muestra al menos un producto relacionado con \"MacBook\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Shopping",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:46.906Z"
+    },
+    {
+      "type": "testcase",
+      "address": "shopping.case.feature.@tc-02",
+      "path": "testcase/OpenCart/shopping.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "fb98a5dc366018c944b229fe5a7e2fba1a17d45a47c741d857d93aa0ccd8d0ff",
+        "remoteId": "testform-demo:1286",
+        "issueNumber": 1286,
+        "createdAt": "2026-12-11T06:06:47Z",
+        "updatedAt": "2026-12-11T06:06:47Z",
+        "title": "Navegar por categorías del menú",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio de OpenCart\nWhen el usuario pasa el cursor sobre la categoría \"Desktops\" en el menú principal\nAnd selecciona la subcategoría \"Mac (1)\"\nThen el sistema muestra los productos correspondientes a la categoría \"Mac\"\nAnd se visualiza el producto \"iMac\" en la cuadrícula de productos\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "module": "Shopping",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:50.111Z"
+    },
+    {
+      "type": "testcase",
+      "address": "admin.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/admin.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "4b8228f23775b20247dd9f35eefabe4880cc274a56f96c414d36c5dc258954c2",
+        "remoteId": "testform-demo:1287",
+        "issueNumber": 1287,
+        "createdAt": "2026-12-11T06:06:50Z",
+        "updatedAt": "2026-12-11T06:06:50Z",
+        "title": "Buscar un usuario existente por nombre de usuario",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como Administrador\nAnd navega a la sección \"Admin\"\nWhen el usuario ingresa un nombre de usuario válido en el campo \"Username\"\nAnd hace clic en el botón \"Search\"\nThen el sistema muestra los detalles del usuario en la tabla \"System Users\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Admin",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:52.679Z"
+    },
+    {
+      "type": "testcase",
+      "address": "admin.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/admin.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "bb5c38d66f9753dc2d10d0c309fedc7222601018d7c9a31ffe00c78ce137585d",
+        "remoteId": "testform-demo:1288",
+        "issueNumber": 1288,
+        "createdAt": "2026-12-11T06:06:53Z",
+        "updatedAt": "2026-12-11T06:06:53Z",
+        "title": "Buscar y filtrar usuarios por Rol y Estado",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como Administrador\nAnd navega a la sección \"Admin\"\nWhen el usuario selecciona el rol \"<rol>\" en el menú \"User Role\"\nAnd selecciona el estado \"<estado>\" en el menú \"Status\"\nAnd hace clic en el botón \"Search\"\nThen la tabla muestra únicamente los usuarios que coinciden con los filtros\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Admin",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:55.130Z"
+    },
+    {
+      "type": "testcase",
+      "address": "admin.case.feature.@tc-03",
+      "path": "testcase/OrangeHRM/admin.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "504c77e91a2a5b9edb4aa6da38132b8239615aba394d5b5308493a972c85d33f",
+        "remoteId": "testform-demo:1289",
+        "issueNumber": 1289,
+        "createdAt": "2026-12-11T06:06:55Z",
+        "updatedAt": "2026-12-11T06:06:55Z",
+        "title": "Limpiar filtros de búsqueda",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como Administrador\nAnd navega a la sección \"Admin\"\nWhen el usuario ingresa \"Admin\" en el campo \"Username\"\nAnd hace clic en el botón \"Reset\"\nThen los campos de búsqueda se vacían a sus valores por defecto\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Admin",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:06:57.599Z"
+    },
+    {
+      "type": "testcase",
+      "address": "admin.case.feature.@tc-04",
+      "path": "testcase/OrangeHRM/admin.case.feature",
+      "tag": "@tc-04",
+      "attributes": {
+        "localHash": "092c6cea1f55f15fc9bac3f2293e15d2ef6d22faaffb1ebced312277ec259883",
+        "remoteId": "testform-demo:1290",
+        "issueNumber": 1290,
+        "createdAt": "2026-12-11T06:06:58Z",
+        "updatedAt": "2026-12-11T06:06:58Z",
+        "title": "Agregar un nuevo usuario del sistema",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como Administrador\nAnd navega a la sección \"Admin\"\nWhen el usuario hace clic en el botón verde \"+ Add\"\nAnd completa los datos requeridos (User Role, Employee Name, Status, Username, Password)\nAnd hace clic en \"Save\"\nThen el sistema guarda al usuario y aparece en la tabla de System Users\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Admin",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:00.478Z"
+    },
+    {
+      "type": "testcase",
+      "address": "buzz.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/buzz.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "876849b3c51bb29e65229c7773a500ec3bbac346051094f9bfd447bf52538986",
+        "remoteId": "testform-demo:1291",
+        "issueNumber": 1291,
+        "createdAt": "2026-12-11T06:07:01Z",
+        "updatedAt": "2026-12-11T06:07:01Z",
+        "title": "Publicar un estado en el muro",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Buzz\"\nWhen el usuario escribe \"Hola a todos, esta es una prueba\" en el cuadro de texto \"Update Status\"\nAnd hace clic en \"Post\"\nThen la publicación debe aparecer en el flujo de noticias recientes\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Buzz",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:03.742Z"
+    },
+    {
+      "type": "testcase",
+      "address": "buzz.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/buzz.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "baed5ff8523296a8654d5282cd0440f5fb7ded955885ac6f034654ce8b9b6512",
+        "remoteId": "testform-demo:1292",
+        "issueNumber": 1292,
+        "createdAt": "2026-12-11T06:07:04Z",
+        "updatedAt": "2026-12-11T06:07:04Z",
+        "title": "Dar 'Me gusta' a una publicación",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Buzz\"\nGiven existe al menos una publicación en el muro\nWhen el usuario hace clic en el ícono del corazón (Like) de una publicación\nThen el contador de \"Likes\" de la publicación debe incrementarse en uno\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Buzz",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:06.713Z"
+    },
+    {
+      "type": "testcase",
+      "address": "dashboard.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/dashboard.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "e76d05ace6b2b1e8110d5b631ba14765f4d7ae823bb5498bdb6aa406faf997bb",
+        "remoteId": "testform-demo:1293",
+        "issueNumber": 1293,
+        "createdAt": "2026-12-11T06:07:07Z",
+        "updatedAt": "2026-12-11T06:07:07Z",
+        "title": "Verificar la visibilidad de todos los widgets principales",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión exitosamente\nAnd es redirigido a la pantalla principal \"Dashboard\"\nWhen Se visualiza el Dashboard\nThen el usuario debe ver los siguientes widgets en el panel:\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Dashboard",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:09.479Z"
+    },
+    {
+      "type": "testcase",
+      "address": "dashboard.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/dashboard.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "b9d5e06640516854f34586ed2681c51e601c38255d255dcc76aeaa57078187ec",
+        "remoteId": "testform-demo:1294",
+        "issueNumber": 1294,
+        "createdAt": "2026-12-11T06:07:09Z",
+        "updatedAt": "2026-12-11T06:07:09Z",
+        "title": "Acceso rápido mediante los iconos de Quick Launch",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión exitosamente\nAnd es redirigido a la pantalla principal \"Dashboard\"\nWhen el usuario hace clic en el ícono \"<icono>\" dentro del widget \"Quick Launch\"\nThen el sistema redirige a la pantalla correspondiente\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Dashboard",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:12.133Z"
+    },
+    {
+      "type": "testcase",
+      "address": "directory.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/directory.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "682800635f50c2797192f026f4503189eaef49c86f2b85b403a943fc27a2bbfa",
+        "remoteId": "testform-demo:1295",
+        "issueNumber": 1295,
+        "createdAt": "2026-12-11T06:07:12Z",
+        "updatedAt": "2026-12-11T06:07:12Z",
+        "title": "Búsqueda exitosa de un empleado",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Directory\"\nWhen el usuario ingresa un nombre en \"Employee Name\"\nAnd hace clic en \"Search\"\nThen se muestran las tarjetas o resultados del empleado correspondiente con su Job Title y Location\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Directory",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:14.796Z"
+    },
+    {
+      "type": "testcase",
+      "address": "directory.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/directory.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "a312147d5baf7e9a15ad7a6a936c9277f145984c6570f1512b738e444801a72b",
+        "remoteId": "testform-demo:1296",
+        "issueNumber": 1296,
+        "createdAt": "2026-12-11T06:07:15Z",
+        "updatedAt": "2026-12-11T06:07:15Z",
+        "title": "Filtrar por puesto de trabajo (Job Title)",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Directory\"\nWhen el usuario selecciona un puesto específico en el menú desplegable \"Job Title\"\nAnd hace clic en \"Search\"\nThen se muestran todos los empleados que tienen asignado ese puesto\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Directory",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:17.357Z"
+    },
+    {
+      "type": "testcase",
+      "address": "leave.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/leave.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "6e961706a8383ded71d81a416bc0c0979aa1d46537433e7174e964462092f76b",
+        "remoteId": "testform-demo:1297",
+        "issueNumber": 1297,
+        "createdAt": "2026-12-11T06:07:17Z",
+        "updatedAt": "2026-12-11T06:07:17Z",
+        "title": "Solicitar un permiso con días disponibles",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Leave\"\nWhen el usuario navega a la pestaña \"Apply\"\nAnd selecciona un \"Leave Type\" válido\nAnd selecciona fechas de inicio y fin válidas\nAnd hace clic en \"Apply\"\nThen el sistema muestra un mensaje de \"Successfully Applied\"\nAnd la solicitud aparece en \"My Leave\" con estado pendiente\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Leave",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:20.107Z"
+    },
+    {
+      "type": "testcase",
+      "address": "leave.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/leave.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "a022cc05dc90946b2cdaf71edb89160f06d1fae6932a923d717fb7d1f4d0d0a8",
+        "remoteId": "testform-demo:1298",
+        "issueNumber": 1298,
+        "createdAt": "2026-12-11T06:07:20Z",
+        "updatedAt": "2026-12-11T06:07:20Z",
+        "title": "Asignar permisos desde el rol de administrador",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Leave\"\nGiven el usuario tiene permisos de administrador o HR\nWhen navega a la pestaña \"Assign Leave\"\nAnd selecciona un empleado, tipo de permiso y fechas\nAnd hace clic en \"Assign\"\nThen el sistema descuenta los días del balance del empleado\nAnd el permiso se registra exitosamente\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Leave",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:22.884Z"
+    },
+    {
+      "type": "testcase",
+      "address": "leave.case.feature.@tc-03",
+      "path": "testcase/OrangeHRM/leave.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "336a3d73904fc81a6e29dcedf3a263e529817b54f6f92da28a36d7297093294c",
+        "remoteId": "testform-demo:1299",
+        "issueNumber": 1299,
+        "createdAt": "2026-12-11T06:07:23Z",
+        "updatedAt": "2026-12-11T06:07:23Z",
+        "title": "Aprobar una solicitud de permiso pendiente",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Leave\"\nGiven el usuario es supervisor o administrador\nWhen navega a la pestaña \"Leave List\"\nAnd busca las solicitudes con estado \"Pending Approval\"\nAnd selecciona la acción \"Approve\" para una solicitud\nAnd hace clic en \"Save\"\nThen el estado de la solicitud cambia a \"Scheduled\" o \"Taken\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Leave",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:25.647Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OrangeHRM/login.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/login.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "92acfc11a612805e34f8ece3e9ffd82a748d3980f8357133d9aaf2af8f049922",
+        "remoteId": "testform-demo:1300",
+        "issueNumber": 1300,
+        "createdAt": "2026-12-11T06:07:26Z",
+        "updatedAt": "2026-12-11T06:07:26Z",
+        "title": "Inicio de sesión exitoso con credenciales válidas",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login de OrangeHRM\nWhen el usuario ingresa el nombre de usuario \"Admin\"\nAnd el usuario ingresa la contraseña \"admin123\"\nAnd hace clic en el botón de \"Login\"\nThen el sistema redirige al usuario al panel principal (Dashboard)\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Login",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:28.358Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OrangeHRM/login.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/login.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "2ff96ccbac9e0856c69930e6e130107fe8216726683f20b3198c6526748e4498",
+        "remoteId": "testform-demo:1301",
+        "issueNumber": 1301,
+        "createdAt": "2026-12-11T06:07:28Z",
+        "updatedAt": "2026-12-11T06:07:28Z",
+        "title": "Inicio de sesión fallido por credenciales incorrectas",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login de OrangeHRM\nWhen el usuario ingresa el nombre de usuario \"<usuario>\"\nAnd el usuario ingresa la contraseña \"<contrasena>\"\nAnd hace clic en el botón de \"Login\"\nThen el sistema deniega el acceso\nAnd muestra el mensaje de error \"Invalid credentials\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Login",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:30.700Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OrangeHRM/login.case.feature.@tc-03",
+      "path": "testcase/OrangeHRM/login.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "f9dd5ee5eb1ad09f7b3413cc58cdc48c81beb4389e2eeae67e08625f96209641",
+        "remoteId": "testform-demo:1302",
+        "issueNumber": 1302,
+        "createdAt": "2026-12-11T06:07:31Z",
+        "updatedAt": "2026-12-11T06:07:31Z",
+        "title": "Intento de inicio de sesión con campos requeridos vacíos",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login de OrangeHRM\nWhen el usuario ingresa el nombre de usuario \"<usuario>\"\nAnd el usuario ingresa la contraseña \"<contrasena>\"\nAnd hace clic en el botón de \"Login\"\nThen el sistema no realiza la petición de inicio de sesión\nAnd muestra el mensaje de validación \"Required\" debajo del campo omitido\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Login",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:33.242Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OrangeHRM/login.case.feature.@tc-04",
+      "path": "testcase/OrangeHRM/login.case.feature",
+      "tag": "@tc-04",
+      "attributes": {
+        "localHash": "4fc24befb59c43d6a0b7beaab57afb5699476e5fdbf830513b950e8ff4f1b9cf",
+        "remoteId": "testform-demo:1303",
+        "issueNumber": 1303,
+        "createdAt": "2026-12-11T06:07:33Z",
+        "updatedAt": "2026-12-11T06:07:33Z",
+        "title": "Redirección para recuperar contraseña",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login de OrangeHRM\nWhen el usuario hace clic en el enlace \"Forgot your password?\"\nThen el sistema redirige al usuario a la vista de recuperación de contraseña\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Login",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:36.294Z"
+    },
+    {
+      "type": "testcase",
+      "address": "OrangeHRM/login.case.feature.@tc-05",
+      "path": "testcase/OrangeHRM/login.case.feature",
+      "tag": "@tc-05",
+      "attributes": {
+        "localHash": "7ea9c75528fef15e2a595d88113edd8145a791154829a60e18d6ba5ab9dbff4a",
+        "remoteId": "testform-demo:1304",
+        "issueNumber": 1304,
+        "createdAt": "2026-12-11T06:07:36Z",
+        "updatedAt": "2026-12-11T06:07:36Z",
+        "title": "Redirección al sitio oficial de OrangeHRM",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login de OrangeHRM\nWhen el usuario hace clic en el enlace \"OrangeHRM, Inc\" del pie de página\nThen se abre una nueva pestaña redirigiendo al sitio oficial de OrangeHRM\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Login",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:39.061Z"
+    },
+    {
+      "type": "testcase",
+      "address": "my_info.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/my_info.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "16b244673ddcccaab7792ead8b38a9b0453e33d7b79c21f594c9bbe69cfaf46a",
+        "remoteId": "testform-demo:1305",
+        "issueNumber": 1305,
+        "createdAt": "2026-12-11T06:07:39Z",
+        "updatedAt": "2026-12-11T06:07:39Z",
+        "title": "Actualizar información de contacto",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"My Info\"\nWhen el usuario selecciona la sección \"Contact Details\"\nAnd actualiza el campo de \"Street 1\" y \"Mobile\"\nAnd hace clic en \"Save\"\nThen el sistema guarda los cambios y muestra un mensaje de éxito\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "My Info",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:42.134Z"
+    },
+    {
+      "type": "testcase",
+      "address": "my_info.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/my_info.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "15e0b6d8c408b87378c11b55c3ee38b1f44b323be0ffd4315549b785cf56e57c",
+        "remoteId": "testform-demo:1306",
+        "issueNumber": 1306,
+        "createdAt": "2026-12-11T06:07:42Z",
+        "updatedAt": "2026-12-11T06:07:42Z",
+        "title": "Agregar contacto de emergencia",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"My Info\"\nWhen el usuario selecciona la sección \"Emergency Contacts\"\nAnd hace clic en \"Add\"\nAnd ingresa el nombre y teléfono del contacto\nAnd hace clic en \"Save\"\nThen el contacto de emergencia aparece listado correctamente\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "My Info",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:45.162Z"
+    },
+    {
+      "type": "testcase",
+      "address": "pim.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/pim.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "787a643ced2464471033998c4051f9d1a3fba1b576e901593f459e6d9d51ddc9",
+        "remoteId": "testform-demo:1307",
+        "issueNumber": 1307,
+        "createdAt": "2026-12-11T06:07:45Z",
+        "updatedAt": "2026-12-11T06:07:45Z",
+        "title": "Agregar un nuevo empleado",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"PIM\"\nWhen el usuario hace clic en el botón \"Add\"\nAnd completa los campos \"First Name\", \"Last Name\" y \"Employee Id\"\nAnd hace clic en \"Save\"\nThen el sistema crea el registro del empleado\nAnd redirige a la vista de detalles personales del empleado\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "PIM",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:47.801Z"
+    },
+    {
+      "type": "testcase",
+      "address": "pim.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/pim.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "82bc23bea925cc69db80688cb03dd411dd548adfbefc1ae60a7b8f6f35611c6a",
+        "remoteId": "testform-demo:1308",
+        "issueNumber": 1308,
+        "createdAt": "2026-12-11T06:07:48Z",
+        "updatedAt": "2026-12-11T06:07:48Z",
+        "title": "Buscar un empleado por nombre",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"PIM\"\nWhen el usuario ingresa un nombre válido en el campo \"Employee Name\"\nAnd hace clic en el botón \"Search\"\nThen la tabla de resultados muestra al empleado correspondiente\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "PIM",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:50.647Z"
+    },
+    {
+      "type": "testcase",
+      "address": "pim.case.feature.@tc-03",
+      "path": "testcase/OrangeHRM/pim.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "ac51a7506d31f78bb8cb283e4238c97bd83fbff03344bdb2a5dd568fc2486f2b",
+        "remoteId": "testform-demo:1309",
+        "issueNumber": 1309,
+        "createdAt": "2026-12-11T06:07:50Z",
+        "updatedAt": "2026-12-11T06:07:50Z",
+        "title": "Eliminar un registro de empleado",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"PIM\"\nGiven existe al menos un empleado en la lista\nWhen el usuario selecciona a un empleado haciendo clic en la casilla de verificación\nAnd hace clic en el botón de eliminar (icono de basurero)\nAnd confirma la eliminación en el diálogo modal\nThen el sistema muestra el mensaje \"Successfully Deleted\"\nAnd el empleado ya no aparece en la lista\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "PIM",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:53.094Z"
+    },
+    {
+      "type": "testcase",
+      "address": "recruitment.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/recruitment.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "3ba9cee51a568f01305947a021686a86243a1eab47875ac0c510af6a17ef12c8",
+        "remoteId": "testform-demo:1310",
+        "issueNumber": 1310,
+        "createdAt": "2026-12-11T06:07:53Z",
+        "updatedAt": "2026-12-11T06:07:53Z",
+        "title": "Crear una nueva vacante",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Recruitment\"\nWhen el usuario navega a \"Vacancies\" y hace clic en \"Add\"\nAnd completa los datos de \"Job Title\", \"Vacancy Name\" y \"Hiring Manager\"\nAnd hace clic en \"Save\"\nThen la vacante se guarda y aparece en la lista de vacantes activas\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Recruitment",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:55.659Z"
+    },
+    {
+      "type": "testcase",
+      "address": "recruitment.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/recruitment.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "0dee6bf1f74efbeddf79305b2afac6ec6977337f0873925bc5f6df18774532ad",
+        "remoteId": "testform-demo:1311",
+        "issueNumber": 1311,
+        "createdAt": "2026-12-11T06:07:56Z",
+        "updatedAt": "2026-12-11T06:07:56Z",
+        "title": "Agregar un candidato nuevo",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Recruitment\"\nWhen el usuario navega a \"Candidates\" y hace clic en \"Add\"\nAnd completa los campos de nombre, apellido y correo\nAnd adjunta un currículum en formato PDF\nAnd hace clic en \"Save\"\nThen el candidato es registrado exitosamente en el sistema con el estado \"Application Initiated\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Recruitment",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:07:58.731Z"
+    },
+    {
+      "type": "testcase",
+      "address": "time.case.feature.@tc-01",
+      "path": "testcase/OrangeHRM/time.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "9542a96d2feb7c348fe06da16c97e6798c91ba38c4daf99d57bda1f73f533a1a",
+        "remoteId": "testform-demo:1312",
+        "issueNumber": 1312,
+        "createdAt": "2026-12-11T06:07:59Z",
+        "updatedAt": "2026-12-11T06:07:59Z",
+        "title": "Realizar \"Punch In\" (Registro de entrada)",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Time\"\nWhen el usuario navega a \"Attendance\" y selecciona \"Punch In/Out\"\nAnd ingresa una nota opcional\nAnd hace clic en \"In\"\nThen el sistema registra la hora actual de entrada\nAnd el estado cambia a \"Punched In\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Time",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:01.327Z"
+    },
+    {
+      "type": "testcase",
+      "address": "time.case.feature.@tc-02",
+      "path": "testcase/OrangeHRM/time.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "42e47f26826f786d3814e9620101b21af70bc2da213d21163ad2a07bfb4c183c",
+        "remoteId": "testform-demo:1313",
+        "issueNumber": 1313,
+        "createdAt": "2026-12-11T06:08:01Z",
+        "updatedAt": "2026-12-11T06:08:01Z",
+        "title": "Crear y enviar una hoja de tiempo (Timesheet)",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd navega a la sección \"Time\"\nWhen el usuario navega a \"Timesheets\" -> \"My Timesheets\"\nAnd selecciona una semana\nAnd agrega las horas trabajadas por proyecto y actividad\nAnd hace clic en \"Submit\"\nThen el estado de la hoja de tiempo cambia a \"Submitted\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "module": "Time",
+          "priority": "@high",
+          "Status": "Done",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:04.147Z"
+    },
+    {
+      "type": "testcase",
+      "address": "account_services.case.feature.@tc-01",
+      "path": "testcase/ParaBank/account_services.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "4ce97fb3a75b1cdb1492d070ccc34487642853bef1440236d8d6a795b016a381",
+        "remoteId": "testform-demo:1314",
+        "issueNumber": 1314,
+        "createdAt": "2026-12-11T06:08:04Z",
+        "updatedAt": "2026-12-11T06:08:04Z",
+        "title": "Abrir una nueva cuenta bancaria",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión en ParaBank\nWhen el usuario hace clic en el enlace \"Open New Account\"\nAnd selecciona el tipo de cuenta \"SAVINGS\"\nAnd selecciona una cuenta existente para transferir los fondos iniciales\nAnd hace clic en el botón \"Open New Account\"\nThen el sistema muestra el mensaje \"Account Opened!\"\nAnd genera un nuevo número de cuenta válido\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Account Services",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:06.517Z"
+    },
+    {
+      "type": "testcase",
+      "address": "account_services.case.feature.@tc-02",
+      "path": "testcase/ParaBank/account_services.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "f7bbbbef0c5420727878b3606e1aa20139c6eb7d1c0f55c75efc05c4451b11e2",
+        "remoteId": "testform-demo:1315",
+        "issueNumber": 1315,
+        "createdAt": "2026-12-11T06:08:06Z",
+        "updatedAt": "2026-12-11T06:08:06Z",
+        "title": "Visualizar el resumen de las cuentas (Accounts Overview)",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión en ParaBank\nWhen el usuario hace clic en el enlace \"Accounts Overview\"\nThen el sistema muestra una tabla con todas las cuentas del cliente\nAnd se visualiza el saldo (\"Balance\") y los fondos disponibles (\"Available Amount\") para cada cuenta\nAnd el total global de los saldos se muestra en la fila inferior \"Total\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Account Services",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:09.272Z"
+    },
+    {
+      "type": "testcase",
+      "address": "loan.case.feature.@tc-01",
+      "path": "testcase/ParaBank/loan.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "f9fd754873b0f5c6a6034e91d48b37fbf7deeba597c58c070f8a3ff455566009",
+        "remoteId": "testform-demo:1316",
+        "issueNumber": 1316,
+        "createdAt": "2026-12-11T06:08:09Z",
+        "updatedAt": "2026-12-11T06:08:09Z",
+        "title": "Solicitar un préstamo exitosamente",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión en ParaBank\nWhen el usuario hace clic en el enlace \"Request Loan\"\nAnd ingresa un monto de préstamo \"1000.00\" (Loan Amount)\nAnd ingresa un pago inicial \"100.00\" (Down Payment)\nAnd selecciona una cuenta desde donde se pagará (From account id)\nAnd hace clic en el botón \"Apply Now\"\nThen el sistema procesa la solicitud\nAnd muestra el estado de la solicitud como \"Approved\"\nAnd genera y muestra un nuevo número de cuenta para el préstamo\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Loan",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:11.940Z"
+    },
+    {
+      "type": "testcase",
+      "address": "loan.case.feature.@tc-02",
+      "path": "testcase/ParaBank/loan.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "9ca1b79c7e91f5b53a43a31b0aa1161abc1b915552a9673592173a1cf7ec505a",
+        "remoteId": "testform-demo:1317",
+        "issueNumber": 1317,
+        "createdAt": "2026-12-11T06:08:12Z",
+        "updatedAt": "2026-12-11T06:08:12Z",
+        "title": "Rechazo de préstamo por monto excesivo",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión en ParaBank\nWhen el usuario hace clic en el enlace \"Request Loan\"\nAnd ingresa un monto de préstamo \"9999999.00\" con un pago inicial mínimo\nAnd hace clic en el botón \"Apply Now\"\nThen el sistema procesa la solicitud\nAnd muestra el estado de la solicitud como \"Denied\"\nAnd el sistema informa de insuficiencia de fondos\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Loan",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:14.715Z"
+    },
+    {
+      "type": "testcase",
+      "address": "register_login.case.feature.@tc-01",
+      "path": "testcase/ParaBank/register_login.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "2ee2390e23c74335363de473e3c0cd7fc75c7b016756d2431e31e32ebf6ba7cc",
+        "remoteId": "testform-demo:1318",
+        "issueNumber": 1318,
+        "createdAt": "2026-12-11T06:08:15Z",
+        "updatedAt": "2026-12-11T06:08:15Z",
+        "title": "Registrar un nuevo usuario exitosamente",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio \"https://parabank.parasoft.com/\"\nWhen el usuario hace clic en el enlace \"Register\"\nAnd completa el formulario de registro con datos válidos (nombre, dirección, SSN, usuario y contraseña)\nAnd hace clic en el botón \"Register\"\nThen el sistema muestra el mensaje \"Your account was created successfully. You are now logged in.\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Registration",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:17.246Z"
+    },
+    {
+      "type": "testcase",
+      "address": "register_login.case.feature.@tc-02",
+      "path": "testcase/ParaBank/register_login.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "246c079258ad81bfba8f087e3de3bea81de9f14055cdf8ecbd2801100bb3b28e",
+        "remoteId": "testform-demo:1319",
+        "issueNumber": 1319,
+        "createdAt": "2026-12-11T06:08:17Z",
+        "updatedAt": "2026-12-11T06:08:17Z",
+        "title": "Iniciar sesión con credenciales válidas",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio \"https://parabank.parasoft.com/\"\nGiven el usuario ya tiene una cuenta registrada\nWhen ingresa su nombre de usuario y contraseña en el panel \"Customer Login\"\nAnd hace clic en el botón \"Log In\"\nThen el sistema lo redirige a la página \"Accounts Overview\"\nAnd muestra el mensaje de bienvenida con su nombre\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Registration",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:20.017Z"
+    },
+    {
+      "type": "testcase",
+      "address": "register_login.case.feature.@tc-03",
+      "path": "testcase/ParaBank/register_login.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "05d7d7f7b0445d9c86b64aee1bb8cb22dbc633e17804b5e1bcb26336ee1b3a9b",
+        "remoteId": "testform-demo:1320",
+        "issueNumber": 1320,
+        "createdAt": "2026-12-11T06:08:20Z",
+        "updatedAt": "2026-12-11T06:08:20Z",
+        "title": "Error al iniciar sesión con credenciales inválidas",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de inicio \"https://parabank.parasoft.com/\"\nWhen ingresa un usuario inválido y una contraseña incorrecta en el panel \"Customer Login\"\nAnd hace clic en el botón \"Log In\"\nThen el sistema muestra un mensaje de error \"The username and password could not be verified.\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "Registration",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:22.590Z"
+    },
+    {
+      "type": "testcase",
+      "address": "transactions.case.feature.@tc-01",
+      "path": "testcase/ParaBank/transactions.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "6a28ffc8a2bed5e657f6b1ae34a83e5be13491a8db8859edf0fdf8245d0f4ea9",
+        "remoteId": "testform-demo:1321",
+        "issueNumber": 1321,
+        "createdAt": "2026-12-11T06:08:23Z",
+        "updatedAt": "2026-12-11T06:08:23Z",
+        "title": "Transferir fondos entre cuentas",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión en ParaBank\nAnd posee al menos dos cuentas con fondos disponibles\nWhen el usuario hace clic en el enlace \"Transfer Funds\"\nAnd ingresa el monto a transferir \"100.00\"\nAnd selecciona la cuenta de origen \"From account\"\nAnd selecciona la cuenta de destino \"To account\"\nAnd hace clic en el botón \"Transfer\"\nThen el sistema muestra el mensaje \"Transfer Complete!\"\nAnd el monto \"100.00\" es reflejado en los detalles de la transacción\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "ProduTransactions",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:25.340Z"
+    },
+    {
+      "type": "testcase",
+      "address": "transactions.case.feature.@tc-02",
+      "path": "testcase/ParaBank/transactions.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "6d3ec44ea238f885a83c547d6707b2cf9634c420b20002b893ea2708eab19259",
+        "remoteId": "testform-demo:1322",
+        "issueNumber": 1322,
+        "createdAt": "2026-12-11T06:08:25Z",
+        "updatedAt": "2026-12-11T06:08:25Z",
+        "title": "Realizar un pago de servicios (Bill Pay)",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión en ParaBank\nAnd posee al menos dos cuentas con fondos disponibles\nWhen el usuario hace clic en el enlace \"Bill Pay\"\nAnd completa los datos del beneficiario \"Payee Information\" (Nombre, Dirección, Número de Cuenta)\nAnd ingresa el monto \"50.00\"\nAnd selecciona la cuenta desde la cual se pagará\nAnd hace clic en el botón \"Send Payment\"\nThen el sistema muestra el mensaje \"Bill Payment Complete\"\nAnd confirma que el pago de \"50.00\" fue enviado correctamente al beneficiario\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "module": "ProduTransactions",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:28.213Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/cart.case.feature.@tc-01",
+      "path": "testcase/SauceDemo/cart.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "2e156e8a0de1d4e76fb0b237f7827586780d19b89ccdf600de211928afa4b696",
+        "remoteId": "testform-demo:1323",
+        "issueNumber": 1323,
+        "createdAt": "2026-12-11T06:08:28Z",
+        "updatedAt": "2026-12-11T06:08:28Z",
+        "title": "Visualizar los productos agregados",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como \"standard_user\"\nAnd ha agregado el producto \"Sauce Labs Bike Light\" al carrito\nWhen hace clic en el ícono superior derecho del carrito\nThen el usuario debe ver la vista \"Your Cart\"\nAnd el producto \"Sauce Labs Bike Light\" debe estar en la lista con QTY \"1\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Cart",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:31.083Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/cart.case.feature.@tc-02",
+      "path": "testcase/SauceDemo/cart.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "e34e8b3a5a33f8db407a30243918c8e15868ee61175621fd9343fa59e5ff70ec",
+        "remoteId": "testform-demo:1324",
+        "issueNumber": 1324,
+        "createdAt": "2026-12-11T06:08:31Z",
+        "updatedAt": "2026-12-11T06:08:31Z",
+        "title": "Remover un producto desde el carrito",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como \"standard_user\"\nAnd ha agregado el producto \"Sauce Labs Bike Light\" al carrito\nWhen hace clic en el ícono superior derecho del carrito\nWhen el usuario hace clic en el botón \"Remove\" del producto\nThen el producto desaparece inmediatamente de la lista\nAnd el carrito se muestra vacío\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Cart",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:33.866Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/cart.case.feature.@tc-03",
+      "path": "testcase/SauceDemo/cart.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "7522e6da6961c91028a079230e420ffab77705069707c8ca2ac79be066bf721f",
+        "remoteId": "testform-demo:1325",
+        "issueNumber": 1325,
+        "createdAt": "2026-12-11T06:08:34Z",
+        "updatedAt": "2026-12-11T06:08:34Z",
+        "title": "Continuar comprando desde el carrito",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como \"standard_user\"\nAnd ha agregado el producto \"Sauce Labs Bike Light\" al carrito\nWhen hace clic en el ícono superior derecho del carrito\nWhen el usuario hace clic en el botón inferior izquierdo \"Continue Shopping\"\nThen el sistema lo redirige de vuelta a la página de \"Products\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Cart",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:36.719Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/checkout.case.feature.@tc-01",
+      "path": "testcase/SauceDemo/checkout.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "0b4b0020318ef35c1c56d4f956d7a3a510517a4bdb0dce5caa87a969c38f0a20",
+        "remoteId": "testform-demo:1326",
+        "issueNumber": 1326,
+        "createdAt": "2026-12-11T06:08:37Z",
+        "updatedAt": "2026-12-11T06:08:37Z",
+        "title": "Llenar información de envío exitosamente",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd está en la vista del carrito con productos agregados\nAnd hace clic en el botón inferior derecho \"Checkout\"\nWhen el usuario ingresa su nombre \"Juan\" en \"First Name\"\nAnd ingresa su apellido \"Pérez\" en \"Last Name\"\nAnd ingresa el código postal \"12345\" en \"Zip/Postal Code\"\nAnd hace clic en el botón \"Continue\"\nThen el sistema lo redirige a la pantalla \"Checkout: Overview\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Checkout",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:39.375Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/checkout.case.feature.@tc-02",
+      "path": "testcase/SauceDemo/checkout.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "cb4f31716971c172dd86bcfa961c90e4e47c9ec0cd1b500adb221a7ec3eb331d",
+        "remoteId": "testform-demo:1327",
+        "issueNumber": 1327,
+        "createdAt": "2026-12-11T06:08:39Z",
+        "updatedAt": "2026-12-11T06:08:39Z",
+        "title": "Validar error por falta de información de envío",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd está en la vista del carrito con productos agregados\nAnd hace clic en el botón inferior derecho \"Checkout\"\nWhen el usuario deja todos los campos vacíos\nAnd hace clic en \"Continue\"\nThen el sistema muestra el mensaje de error \"Error: First Name is required\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Checkout",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:42.237Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/checkout.case.feature.@tc-03",
+      "path": "testcase/SauceDemo/checkout.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "c03658c83dcdbb9fec44b2d1d08f6044e66daabfc127606e574ea8f087f586ee",
+        "remoteId": "testform-demo:1328",
+        "issueNumber": 1328,
+        "createdAt": "2026-12-11T06:08:42Z",
+        "updatedAt": "2026-12-11T06:08:42Z",
+        "title": "Finalizar compra exitosamente",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión\nAnd está en la vista del carrito con productos agregados\nAnd hace clic en el botón inferior derecho \"Checkout\"\nGiven el usuario ha completado el formulario de envío y está en \"Checkout: Overview\"\nWhen verifica que el precio \"Item total\" y los impuestos \"Tax\" sean correctos\nAnd hace clic en el botón verde \"Finish\"\nThen el sistema muestra la pantalla \"Checkout: Complete!\"\nAnd el usuario visualiza el mensaje \"Thank you for your order!\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Checkout",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:44.953Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/login.case.feature.@tc-01",
+      "path": "testcase/SauceDemo/login.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "0f5663fe1115a6d581a6babc940bf17141db9723b71f8c7d959f3b2ee6468dc3",
+        "remoteId": "testform-demo:1329",
+        "issueNumber": 1329,
+        "createdAt": "2026-12-11T06:08:45Z",
+        "updatedAt": "2026-12-11T06:08:45Z",
+        "title": "Iniciar sesión exitosamente con usuario estándar",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login \"https://www.saucedemo.com\"\nWhen el usuario ingresa el nombre de usuario \"standard_user\"\nAnd ingresa la contraseña \"secret_sauce\"\nAnd hace clic en el botón \"Login\"\nThen el sistema lo redirige a la página de inventario \"Products\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Login",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:47.364Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/login.case.feature.@tc-02",
+      "path": "testcase/SauceDemo/login.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "7a58cd60697fcf29569b676c08f7a8dd6fdf116ce9611f79f6d72dca747bd20f",
+        "remoteId": "testform-demo:1330",
+        "issueNumber": 1330,
+        "createdAt": "2026-12-11T06:08:47Z",
+        "updatedAt": "2026-12-11T06:08:47Z",
+        "title": "Iniciar sesión con un usuario bloqueado",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login \"https://www.saucedemo.com\"\nWhen el usuario ingresa el nombre de usuario \"locked_out_user\"\nAnd ingresa la contraseña \"secret_sauce\"\nAnd hace clic en el botón \"Login\"\nThen el sistema muestra el mensaje de error \"Epic sadface: Sorry, this user has been locked out.\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Login",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:50.170Z"
+    },
+    {
+      "type": "testcase",
+      "address": "SauceDemo/login.case.feature.@tc-03",
+      "path": "testcase/SauceDemo/login.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "defa53007b58a31d5c755a6ca99601ea989ab4113305494d250dcdaee576e636",
+        "remoteId": "testform-demo:1331",
+        "issueNumber": 1331,
+        "createdAt": "2026-12-11T06:08:50Z",
+        "updatedAt": "2026-12-11T06:08:50Z",
+        "title": "Error al iniciar sesión sin credenciales",
+        "body": "```gherkin\nGiven el usuario se encuentra en la página de login \"https://www.saucedemo.com\"\nWhen el usuario hace clic en el botón \"Login\" sin ingresar datos\nThen el sistema muestra el mensaje de error \"Epic sadface: Username is required\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Login",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:52.465Z"
+    },
+    {
+      "type": "testcase",
+      "address": "products.case.feature.@tc-01",
+      "path": "testcase/SauceDemo/products.case.feature",
+      "tag": "@tc-01",
+      "attributes": {
+        "localHash": "a29eff00590606aff517117e23b450e8c477af6cda0dfc4db0c62c03adb6580a",
+        "remoteId": "testform-demo:1332",
+        "issueNumber": 1332,
+        "createdAt": "2026-12-11T06:08:52Z",
+        "updatedAt": "2026-12-11T06:08:52Z",
+        "title": "Agregar un producto al carrito",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como \"standard_user\"\nAnd se encuentra en la página principal de \"Products\"\nWhen el usuario hace clic en el botón \"Add to cart\" del producto \"Sauce Labs Backpack\"\nThen el botón del producto cambia a color rojo con el texto \"Remove\"\nAnd el ícono del carrito en la esquina superior derecha muestra un \"1\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Products",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:55.052Z"
+    },
+    {
+      "type": "testcase",
+      "address": "products.case.feature.@tc-02",
+      "path": "testcase/SauceDemo/products.case.feature",
+      "tag": "@tc-02",
+      "attributes": {
+        "localHash": "9daadea24e11552db06861f02d4fb325809580d2e3cc356b472835ec81348086",
+        "remoteId": "testform-demo:1333",
+        "issueNumber": 1333,
+        "createdAt": "2026-12-11T06:08:55Z",
+        "updatedAt": "2026-12-11T06:08:55Z",
+        "title": "Remover un producto desde la página de inventario",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como \"standard_user\"\nAnd se encuentra en la página principal de \"Products\"\nGiven el usuario tiene el producto \"Sauce Labs Backpack\" en el carrito\nWhen el usuario hace clic en el botón \"Remove\" de dicho producto\nThen el botón cambia nuevamente a \"Add to cart\" verde\nAnd el contador numérico del carrito se oculta\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Products",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:08:58.255Z"
+    },
+    {
+      "type": "testcase",
+      "address": "products.case.feature.@tc-03",
+      "path": "testcase/SauceDemo/products.case.feature",
+      "tag": "@tc-03",
+      "attributes": {
+        "localHash": "9f72eae7d85424378bc45413827d9f41f93e93d46cb23c9eca80255b875ccd69",
+        "remoteId": "testform-demo:1334",
+        "issueNumber": 1334,
+        "createdAt": "2026-12-11T06:08:58Z",
+        "updatedAt": "2026-12-11T06:08:58Z",
+        "title": "Ordenar productos usando el filtro",
+        "body": "```gherkin\nGiven el usuario ha iniciado sesión como \"standard_user\"\nAnd se encuentra en la página principal de \"Products\"\nWhen el usuario selecciona la opción \"<opcion_filtro>\" en el menú desplegable superior derecho\nThen los productos se reordenan según el criterio \"<criterio>\"\n```",
+        "labels": [
+          "testcase"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "module": "Products",
+          "Status": "Done",
+          "priority": "@medium",
+          "type_of_test": "funcional",
+          "automate": "not apply"
+        }
+      },
+      "lastApplied": "2026-12-11T06:09:01.082Z"
+    }
+  ],
   "outputs": {}
 }
