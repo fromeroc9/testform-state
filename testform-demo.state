@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "serial": 102,
+  "serial": 103,
   "lineage": "fd274d7c-ad14-4294-bc84-ca527701346d",
-  "lastSync": "2026-12-11T06:21:13.543Z",
+  "lastSync": "2026-12-11T06:22:03.859Z",
   "provider": "github",
   "resources": [
     {
@@ -2878,6 +2878,347 @@
         }
       },
       "lastApplied": "2026-12-11T06:18:41.197Z"
+    },
+    {
+      "type": "testplan",
+      "address": "Magento.plan.feature.@tp-1",
+      "path": "testplans/Magento.plan.feature",
+      "tag": "@tp-1",
+      "attributes": {
+        "localHash": "47e1edcb1c6e1ae3e6e8a496fab2b715cec8d7d6343759840f90b37b868351bc",
+        "remoteId": "testform-demo:1355",
+        "issueNumber": 1355,
+        "createdAt": "2026-12-11T06:21:16Z",
+        "updatedAt": "2026-12-11T06:21:16Z",
+        "title": "Plan de Pruebas Magento",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Plan Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **1** | **3** | **4** |\n\n### 🚀 Test Runs Execution\n\n| Status | Test Run | Target / Origin |\n| :---: | :--- | :--- |\n| 🟡 Skipped | #1335 Magento-20260611_155546_5f736a | `testruns/Magento-20260611_155546_5f736a.run.feature` |\n| ⏳ Pending | #1336 Magento-20260612_120000_6be4l9 | `testruns/Magento-20260612_120000_6be4l9.run.feature` |\n| ⏳ Pending | #1337 Magento-20260612_120001_hq71js | `testruns/Magento-20260612_120001_hq71js.run.feature` |\n| ⏳ Pending | #1338 Magento-20260612_120002_9ca62m | `testruns/Magento-20260612_120002_9ca62m.run.feature` |",
+        "labels": [
+          "testplan"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "component": "microservicio-1",
+          "squad": "Nirvana",
+          "priority": "@high",
+          "Status": "pending"
+        },
+        "status": "pending",
+        "testruns": {
+          "testruns/Magento-20260611_155546_5f736a.run.feature": "skipped",
+          "testruns/Magento-20260612_120000_6be4l9.run.feature": "pending",
+          "testruns/Magento-20260612_120001_hq71js.run.feature": "pending",
+          "testruns/Magento-20260612_120002_9ca62m.run.feature": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:21:22.379Z"
+    },
+    {
+      "type": "testplan",
+      "address": "OpenCart.plan.feature.@tp-2",
+      "path": "testplans/OpenCart.plan.feature",
+      "tag": "@tp-2",
+      "attributes": {
+        "localHash": "8846d1c00c1c8a0259bb30ba79afa9e76514166f05e2c10080a69b0e011e096e",
+        "remoteId": "testform-demo:1356",
+        "issueNumber": 1356,
+        "createdAt": "2026-12-11T06:21:22Z",
+        "updatedAt": "2026-12-11T06:21:22Z",
+        "title": "Plan de Pruebas OpenCart",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Plan Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **4** | **4** |\n\n### 🚀 Test Runs Execution\n\n| Status | Test Run | Target / Origin |\n| :---: | :--- | :--- |\n| ⏳ Pending | #1339 OpenCart-20260611_155551_34d41d | `testruns/OpenCart-20260611_155551_34d41d.run.feature` |\n| ⏳ Pending | #1340 OpenCart-20260612_120000_zkzodt | `testruns/OpenCart-20260612_120000_zkzodt.run.feature` |\n| ⏳ Pending | #1341 OpenCart-20260612_120001_lcte3d | `testruns/OpenCart-20260612_120001_lcte3d.run.feature` |\n| ⏳ Pending | #1342 OpenCart-20260612_120002_88b60u | `testruns/OpenCart-20260612_120002_88b60u.run.feature` |",
+        "labels": [
+          "testplan"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OpenCart",
+          "component": "microservicio-3",
+          "squad": "Moderatto",
+          "priority": "@medium",
+          "Status": "pending"
+        },
+        "status": "pending",
+        "testruns": {
+          "testruns/OpenCart-20260611_155551_34d41d.run.feature": "pending",
+          "testruns/OpenCart-20260612_120000_zkzodt.run.feature": "pending",
+          "testruns/OpenCart-20260612_120001_lcte3d.run.feature": "pending",
+          "testruns/OpenCart-20260612_120002_88b60u.run.feature": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:21:28.421Z"
+    },
+    {
+      "type": "testplan",
+      "address": "OrangeHRM.plan.feature.@tp-3",
+      "path": "testplans/OrangeHRM.plan.feature",
+      "tag": "@tp-3",
+      "attributes": {
+        "localHash": "b6904ac07c610423e0e9317c7b91e8dee30ea7521dfb3e595b1a8b557b662463",
+        "remoteId": "testform-demo:1357",
+        "issueNumber": 1357,
+        "createdAt": "2026-12-11T06:21:28Z",
+        "updatedAt": "2026-12-11T06:21:28Z",
+        "title": "Plan de Pruebas OrangeHRM",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Plan Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **4** | **4** |\n\n### 🚀 Test Runs Execution\n\n| Status | Test Run | Target / Origin |\n| :---: | :--- | :--- |\n| ⏳ Pending | #1343 OrangeHRM-20260611_155558_06a56c | `testruns/OrangeHRM-20260611_155558_06a56c.run.feature` |\n| ⏳ Pending | #1344 OrangeHRM-20260612_120000_5wtb8a | `testruns/OrangeHRM-20260612_120000_5wtb8a.run.feature` |\n| ⏳ Pending | #1345 OrangeHRM-20260612_120001_85ddc4 | `testruns/OrangeHRM-20260612_120001_85ddc4.run.feature` |\n| ⏳ Pending | #1346 OrangeHRM-20260612_120002_4dusjo | `testruns/OrangeHRM-20260612_120002_4dusjo.run.feature` |",
+        "labels": [
+          "testplan"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "OrangeHRM",
+          "component": "microservicio-9",
+          "squad": "Green Day",
+          "priority": "@low",
+          "Status": "pending"
+        },
+        "status": "pending",
+        "testruns": {
+          "testruns/OrangeHRM-20260611_155558_06a56c.run.feature": "pending",
+          "testruns/OrangeHRM-20260612_120000_5wtb8a.run.feature": "pending",
+          "testruns/OrangeHRM-20260612_120001_85ddc4.run.feature": "pending",
+          "testruns/OrangeHRM-20260612_120002_4dusjo.run.feature": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:21:34.908Z"
+    },
+    {
+      "type": "testplan",
+      "address": "ParaBank-simple.plan.feature.@tp-6",
+      "path": "testplans/ParaBank-simple.plan.feature",
+      "tag": "@tp-6",
+      "attributes": {
+        "localHash": "3fa5391deb62bab043ec5a16b1ca5c8425d7cd3a8b3602e3a83a49423ddd10d6",
+        "remoteId": "testform-demo:1358",
+        "issueNumber": 1358,
+        "createdAt": "2026-12-11T06:21:35Z",
+        "updatedAt": "2026-12-11T06:21:35Z",
+        "title": "Plan de Pruebas ParaBank",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Plan Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **1** | **1** |\n\n### 🚀 Test Runs Execution\n\n| Status | Test Run | Target / Origin |\n| :---: | :--- | :--- |\n| ⏳ Pending | #1347 ParaBank-20260611_155609_da5690 | `testruns/ParaBank-20260611_155609_da5690.run.feature` |",
+        "labels": [
+          "testplan"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "component": "microservicio-4",
+          "squad": "Father of Peace",
+          "priority": "@low",
+          "Status": "pending"
+        },
+        "status": "pending",
+        "testruns": {
+          "testruns/ParaBank-20260611_155609_da5690.run.feature": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:21:38.656Z"
+    },
+    {
+      "type": "testplan",
+      "address": "ParaBank.plan.feature.@tp-4",
+      "path": "testplans/ParaBank.plan.feature",
+      "tag": "@tp-4",
+      "attributes": {
+        "localHash": "09d6f550dd592a2ff83dd0927e95371dd58b324a1e6e3b131816157ab64afaaf",
+        "remoteId": "testform-demo:1359",
+        "issueNumber": 1359,
+        "createdAt": "2026-12-11T06:21:38Z",
+        "updatedAt": "2026-12-11T06:21:38Z",
+        "title": "Plan de Pruebas ParaBank",
+        "body": "### ⏳ **PENDING** &nbsp;•&nbsp; **Plan Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **0** | **0** | **0** | **0** | **3** | **3** |\n\n### 🚀 Test Runs Execution\n\n| Status | Test Run | Target / Origin |\n| :---: | :--- | :--- |\n| ⏳ Pending | #1348 ParaBank-20260612_120000_7l14q3 | `testruns/ParaBank-20260612_120000_7l14q3.run.feature` |\n| ⏳ Pending | #1349 ParaBank-20260612_120001_vjb5b7 | `testruns/ParaBank-20260612_120001_vjb5b7.run.feature` |\n| ⏳ Pending | #1350 ParaBank-20260612_120002_jziiea | `testruns/ParaBank-20260612_120002_jziiea.run.feature` |",
+        "labels": [
+          "testplan"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "ParaBank",
+          "component": "microservicio-4",
+          "squad": "Father of Peace",
+          "priority": "@medium",
+          "Status": "pending"
+        },
+        "status": "pending",
+        "testruns": {
+          "testruns/ParaBank-20260612_120000_7l14q3.run.feature": "pending",
+          "testruns/ParaBank-20260612_120001_vjb5b7.run.feature": "pending",
+          "testruns/ParaBank-20260612_120002_jziiea.run.feature": "pending"
+        }
+      },
+      "lastApplied": "2026-12-11T06:21:43.679Z"
+    },
+    {
+      "type": "testplan",
+      "address": "SauceDemo.plan.feature.@tp-5",
+      "path": "testplans/SauceDemo.plan.feature",
+      "tag": "@tp-5",
+      "attributes": {
+        "localHash": "3bd7679a5a7cce37f756546943e90ed7f1c1b70b2b5b9c0b6129e161782c943e",
+        "remoteId": "testform-demo:1360",
+        "issueNumber": 1360,
+        "createdAt": "2026-12-11T06:21:43Z",
+        "updatedAt": "2026-12-11T06:21:43Z",
+        "title": "Plan de Pruebas SauceDemo",
+        "body": "### 🔴 **FAILED** &nbsp;•&nbsp; **Plan Execution Verdict**\n| 🟢 Passed | 🔴 Failed | ⚠️ Ambiguous | 🚫 Blocked | 🟡 Skipped | ⏳ Pending | 📊 Total |\n| :-: | :-: | :-: | :-: | :-: | :-: | :-: |\n| **0** | **1** | **1** | **0** | **0** | **2** | **4** |\n\n### 🚀 Test Runs Execution\n\n| Status | Test Run | Target / Origin |\n| :---: | :--- | :--- |\n| ⏳ Pending | #1351 SauceDemo-20260611_155620_2598ef | `testruns/SauceDemo-20260611_155620_2598ef.run.feature` |\n| ⏳ Pending | #1352 SauceDemo-20260612_120000_qz3vjx | `testruns/SauceDemo-20260612_120000_qz3vjx.run.feature` |\n| ⚠️ Ambiguous | #1353 SauceDemo-20260612_120001_ah4sw0 | `testruns/SauceDemo-20260612_120001_ah4sw0.run.feature` |\n| 🔴 Failed | #1354 SauceDemo-20260612_120002_gp1yim | `testruns/SauceDemo-20260612_120002_gp1yim.run.feature` |",
+        "labels": [
+          "testplan"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "component": "microservicio-7",
+          "squad": "Nirvana",
+          "priority": "@high",
+          "Status": "failed"
+        },
+        "status": "failed",
+        "testruns": {
+          "testruns/SauceDemo-20260611_155620_2598ef.run.feature": "pending",
+          "testruns/SauceDemo-20260612_120000_qz3vjx.run.feature": "pending",
+          "testruns/SauceDemo-20260612_120001_ah4sw0.run.feature": "ambiguous",
+          "testruns/SauceDemo-20260612_120002_gp1yim.run.feature": "failed"
+        }
+      },
+      "lastApplied": "2026-12-11T06:21:50.050Z"
+    },
+    {
+      "type": "bug",
+      "address": "defects_1795849227251.bug.feature.@bg-1",
+      "path": "bugs/defects_1795849227251.bug.feature",
+      "tag": "@bg-1",
+      "attributes": {
+        "localHash": "9df95725b9650d6fa1d1da4b55f122a16aa038a2e7a6a0a5787c8b451ad5fdc6",
+        "remoteId": "testform-demo:1361",
+        "issueNumber": 1361,
+        "createdAt": "2026-12-11T06:21:50Z",
+        "updatedAt": "2026-12-11T06:21:50Z",
+        "title": "Sana Sana colita de rana",
+        "body": "### 🐾 Steps to Reproduce\n```gherkin\nGiven El sana sana\nWhen tiene colita derna\nThen no sano hoy ni mañana\n```\n\n### 🔗 Context\n- **Testcase:** `Not applicable`\n- **Testrun:** #1353 (`testruns/SauceDemo-20260612_120001_ah4sw0.run.feature`)\n\n### 🚨 Trace\n```text\nQue pasa si no sana ni hoy ni mañana ?\n```",
+        "labels": [
+          "bug",
+          "adhoc"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "Status": "in_progress",
+          "priority": "@medium",
+          "linked": "testruns/SauceDemo-20260612_120001_ah4sw0.run.feature"
+        },
+        "status": "in_progress",
+        "trace": "Que pasa si no sana ni hoy ni mañana ?",
+        "testrun": "testruns/SauceDemo-20260612_120001_ah4sw0.run.feature"
+      },
+      "lastApplied": "2026-12-11T06:21:53.090Z"
+    },
+    {
+      "type": "bug",
+      "address": "Magento-20260612_120000_6be4l9_bugs.bug.feature.@bg-1",
+      "path": "bugs/Magento-20260612_120000_6be4l9_bugs.bug.feature",
+      "tag": "@bg-1",
+      "attributes": {
+        "localHash": "19a092719869dd59b7a81127a16e06033f648cc5cabbeb24a64fdaed83fb48ec",
+        "remoteId": "testform-demo:1362",
+        "issueNumber": 1362,
+        "createdAt": "2026-12-11T06:21:53Z",
+        "updatedAt": "2026-12-11T06:21:53Z",
+        "title": "Defecto no especificado",
+        "body": "### 🔗 Context\n- **Testcase:** `Magento/catalog.case.feature.@tc-02`\n- **Testrun:** #1336 (`testcycle/Magento-20260612_120000_6be4l9.run.feature`)",
+        "labels": [
+          "bug"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "Status": "open",
+          "priority": "@medium",
+          "linked": "testcycle/Magento-20260612_120000_6be4l9.run.feature"
+        },
+        "status": "open",
+        "testcase": "Magento/catalog.case.feature.@tc-02",
+        "testrun": "testcycle/Magento-20260612_120000_6be4l9.run.feature"
+      },
+      "lastApplied": "2026-12-11T06:21:56.041Z"
+    },
+    {
+      "type": "bug",
+      "address": "Magento-20260612_120000_6be4l9_bugs.bug.feature.@bg-2",
+      "path": "bugs/Magento-20260612_120000_6be4l9_bugs.bug.feature",
+      "tag": "@bg-2",
+      "attributes": {
+        "localHash": "8e7c3069db9788bd35d0fc60910277902ce3ebb238420fc0cb4dcd6a5afa4d0b",
+        "remoteId": "testform-demo:1363",
+        "issueNumber": 1363,
+        "createdAt": "2026-12-11T06:21:56Z",
+        "updatedAt": "2026-12-11T06:21:56Z",
+        "title": "Nuevo defecto",
+        "body": "### 🔗 Context\n- **Testcase:** `Magento/catalog.case.feature.@tc-02`\n- **Testrun:** #1336 (`testcycle/Magento-20260612_120000_6be4l9.run.feature`)",
+        "labels": [
+          "bug"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "Magento",
+          "Status": "open",
+          "priority": "@medium",
+          "linked": "testcycle/Magento-20260612_120000_6be4l9.run.feature"
+        },
+        "status": "open",
+        "testcase": "Magento/catalog.case.feature.@tc-02",
+        "testrun": "testcycle/Magento-20260612_120000_6be4l9.run.feature"
+      },
+      "lastApplied": "2026-12-11T06:21:58.838Z"
+    },
+    {
+      "type": "bug",
+      "address": "SauceDemo-20260612_120002_gp1yim.bug.feature.@bg-01",
+      "path": "bugs/SauceDemo-20260612_120002_gp1yim.bug.feature",
+      "tag": "@bg-01",
+      "attributes": {
+        "localHash": "30df97094e1463e1394467c41ced4d2744bf0b951428aee6bffabde81025f87c",
+        "remoteId": "testform-demo:1364",
+        "issueNumber": 1364,
+        "createdAt": "2026-12-11T06:22:00Z",
+        "updatedAt": "2026-12-11T06:22:00Z",
+        "title": "No carga los productos del carrito",
+        "body": "### 🐾 Steps to Reproduce\n```gherkin\nGiven usuario inicia sesión en la aplicación\nWhen usuario agrega un producto al carrito\nThen usuario no puede ver los productos en el carrito\n```\n\n### 🔗 Context\n- **Testcase:** `SauceDemo/products.case.feature.@tc-01`\n- **Testrun:** #1354 (`testcycle/SauceDemo-20260612_120002_gp1yim.run.feature`)\n\n### 🚨 Trace\n```text\nHola Mundo.\n```\n\n### Attachments\n![Evidence](https://github.com/user-attachments/assets/618de652-c08b-4e2f-acaf-e2cd30e48182)",
+        "labels": [
+          "bug"
+        ],
+        "assignees": [
+          "fromeroc9"
+        ],
+        "metadata": {
+          "project": "SauceDemo",
+          "priority": "@medium",
+          "Status": "in_progress",
+          "linked": "testcycle/SauceDemo-20260612_120002_gp1yim.run.feature"
+        },
+        "status": "in_progress",
+        "trace": "Hola Mundo.",
+        "attach": [
+          "bg-1_1794601845303.png"
+        ],
+        "testcase": "SauceDemo/products.case.feature.@tc-01",
+        "testrun": "testcycle/SauceDemo-20260612_120002_gp1yim.run.feature"
+      },
+      "lastApplied": "2026-12-11T06:22:03.854Z"
     }
   ],
   "outputs": {}
